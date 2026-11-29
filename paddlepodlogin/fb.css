@@ -1,0 +1,28 @@
+/* feedback round 2 */
+.fbar{display:inline-block;width:110px;height:8px;border-radius:6px;background:#E6EDF3;vertical-align:middle;overflow:hidden;flex:none}.fbar i{display:block;height:100%;background:var(--teal);border-radius:6px}.fbar.amber i{background:#E0A526}.fbar.grey i{background:#9AA9B6}.fbar.green i{background:var(--teal)}
+.utabs .cnt{background:var(--yellow);color:var(--navy);border-radius:10px;padding:0 7px;font-size:12px;margin-left:4px}
+.rowb{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:12px;padding:12px 4px;border-top:1px solid #EEF2F6;cursor:pointer}.rowb:first-of-type{border-top:0}.rowb:hover{background:var(--bg)}.rowb:focus-visible{outline:3px solid var(--yellow)}
+.card.dim{opacity:.7}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--line);border-radius:14px;padding:8px 14px;font:600 14px var(--display);color:var(--navy);display:grid;gap:0;min-height:44px;align-content:center;background:#fff}
+.chip small{font:500 11.5px var(--body);color:var(--teal-ink,#1d6f61)}.chip:hover{border-color:var(--navy)}.chip:focus-visible{outline:3px solid var(--yellow)}.chip.off{opacity:.5;cursor:not-allowed}.chip.off small{color:var(--muted)}.chip.static{display:inline-flex;gap:6px;cursor:default}.chip.static button{all:unset;cursor:pointer;color:var(--muted);padding:0 4px}
+.kpis+.card,.utabs+.card,.utabs+.grid{margin-top:12px}
+/* help me choose */
+.wz{display:grid;gap:14px}.wz-d{display:flex;gap:6px}.wz-d i{height:6px;flex:1;border-radius:4px;background:#E6EDF3}.wz-d i.on{background:var(--navy)}
+.wz h3{font-size:22px;line-height:1.25}.wz-o{display:grid;gap:10px}.wz-o button{all:unset;box-sizing:border-box;cursor:pointer;border:2px solid var(--line);border-radius:16px;padding:16px 18px;font:600 17px var(--display);color:var(--navy);min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff}.wz-o button:hover{border-color:var(--navy);background:var(--bg)}.wz-o button:focus-visible{outline:3px solid var(--yellow)}
+.wz-r{text-align:center;display:grid;gap:10px;justify-items:center;padding:6px 0}.wz-r .big{font:600 26px var(--display);color:var(--navy)}
+/* payments clarity */
+.cov{display:grid;gap:8px;background:var(--bg);border-radius:14px;padding:12px 14px}.cov div{display:flex;gap:10px;align-items:baseline}.cov b{min-width:96px;color:var(--navy)}
+.stg{display:inline-block;font:600 12px var(--display);background:color-mix(in srgb,var(--teal) 18%,#fff);color:var(--navy);border-radius:10px;padding:2px 9px}
+@media (max-width:900px){.fbar{width:70px}.chip{flex:1 1 44%}.utabs{overflow-x:auto;flex-wrap:nowrap}.utabs button{flex:none}}
+.f input[type=number],.f input[type=tel],.f input[type=date]{border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;font:500 15px var(--body);min-height:44px;width:100%;background:#fff}
+/* simple menu */
+.sb-t,.sb-help{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;width:calc(100% - 16px);margin:6px 8px;padding:11px 14px;border-radius:12px;cursor:pointer;font:600 14px var(--display);color:#B9CBD8;min-height:44px}
+.sb-t:hover,.sb-help:hover{background:rgba(255,255,255,.08);color:#fff}.sb-t:focus-visible,.sb-help:focus-visible{outline:3px solid var(--yellow)}
+.sb-t .ch{width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .15s}.sb-t .ch.up{transform:rotate(225deg);margin-top:3px}
+.sb-more{display:grid;gap:2px;border-top:1px solid rgba(255,255,255,.1);padding-top:6px;margin-top:2px}.sb-more[hidden]{display:none}
+.sb-help{margin-top:14px;border-top:1px solid rgba(255,255,255,.1);border-radius:0 0 12px 12px;justify-content:flex-start;padding-top:14px}
+.more-h{font:600 12px var(--display);letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:14px 2px 8px}.more-h:first-child{margin-top:0}
+.rowb .grow{min-width:0}.rowb svg{flex:none}.row>.pill,.rowb>.pill{white-space:nowrap;flex:none}
+@media (max-width:900px){.rowb{padding-right:0}.row>.pill{font-size:12px}.row>.btn.sm{flex:none}.tbl{overflow-x:auto}}
+@media (max-width:900px){.row{flex-wrap:wrap}.row>.grow{flex:1 1 170px}.row>.btn.sm{flex:none}.row>.av{flex:none}}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}}

@@ -447,6 +447,7 @@ Object.assign(ACT,{
 document.addEventListener('change',e=>{const el=e.target;if(!el.dataset||el.dataset.cp!=='img'||!el.files||!el.files[0])return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const sc=Math.min(1,1000/im.width),cv=document.createElement('canvas');cv.width=im.width*sc;cv.height=im.height*sc;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);xOf(findC(TT.cp)).img=cv.toDataURL('image/jpeg',.82);cpPic();toast('Photo updated.')};im.src=rd.result};rd.readAsDataURL(el.files[0])});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&TT.cp&&!document.querySelector('#modal .modal'))ACT.cpClose()});
 
+window.PPT={classesFor,findC,TEACH,dateOf,hm,POOLS,get TT(){return TT}};
 const _fh=window.__h0||'';
 try{if(!_fh||_fh==='#'){S.role='admin';S.view='timetable'}else{const h=_fh.slice(1).split('-');if(VIEWS[h[0]]&&VIEWS[h[0]][h[1]]){S.role=h[0];S.view=h[1]}}}catch(e){}
 render();
