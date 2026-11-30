@@ -14,6 +14,8 @@ const TPL={
  sensory:[['10:30','Pool sensory','Lights, calm, quiet',3.75,14],['15:30','Pool sensory','Lights, calm, quiet',3.75,14]],
  play:[['10:00','Little explorers playtime','Under 5s, drop in',0,30]]};
 const VEN=['Killingworth','Shiremoor'];
+const IMG={lesson:'2d05fb3059',open:'676b43e150',family:'442360ac33',sensory:'475b76ef3d',play:'7f67fa2ce5'},VIMG={Killingworth:'32a381c179',Shiremoor:'676b43e150'},VADD={Killingworth:'Camperdown, NE12',Shiremoor:'New York Road, NE27'};
+const bg=i=>`style="background-image:url(/paddlepod/assets/${i}.webp)"`;
 const KIDS=[{id:'k1',n:'Sam',a:'14 months',stage:'Babies'},{id:'k2',n:'Ava',a:'3 years',stage:'Pre-school'},{id:'k3',n:'Mia',a:'7 years',stage:'Juniors'}];
 let st,mine=[];
 try{mine=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
@@ -51,11 +53,11 @@ function sLand(){
  ${mine.length?`<p class="bk-minelink">You have ${mine.length} booking${mine.length>1?'s':''} in this browser. <button data-pick="mine">View my bookings</button></p>`:''}`}
 function steps(){return ['Choose','Who’s coming','Check & pay','Done'].map((x,i)=>`<span class="${i===st.step?'on':i<st.step?'done':''}"><b>${i<st.step?'✓':i+1}</b>${x}</span>`).join('')}
 function sChoose(){
- const ss=sessions(),days=Array.from({length:10},(_,i)=>{const d=dateOf(i);return `<button class="bk-day ${st.day===i?'on':''}" data-day="${i}">${d.toLocaleDateString('en-GB',{weekday:'short'})}<strong>${d.getDate()}</strong></button>`}).join('');
- return `<div class="bk-card"><h3>What would you like to book?</h3><p class="s">Tap one. Everything is in one place.</p>
- <div class="bk-chips">${KINDS.map(k=>`<button class="bk-chip ${st.kind===k.id?'on':''}" data-kind="${k.id}">${k.name}</button>`).join('')}</div>
- <p class="s" style="margin-top:-6px">${KINDS.find(k=>k.id===st.kind).note}</p>
- <div class="bk-chips">${VEN.map(v=>`<button class="bk-chip ${st.venue===v?'on':''}" data-ven="${v}">${v}</button>`).join('')}</div>
+ const ss=sessions(),sd=dateOf(st.day),days=Array.from({length:14},(_,i)=>{const d=dateOf(i);return `<button class="bk-day ${st.day===i?'on':''}" data-day="${i}"><small>${d.toLocaleDateString('en-GB',{weekday:'short'})}</small><strong>${d.getDate()}</strong><small class="mo">${d.toLocaleDateString('en-GB',{month:'short'})}</small></button>`}).join('');
+ return `<div class="bk-card"><h3>What would you like to book?</h3><p class="s">Tap a picture. Everything is in one place.</p>
+ <div class="bk-tiles">${KINDS.map(k=>`<button class="bk-tile ${st.kind===k.id?'on':''}" data-kind="${k.id}" ${bg(IMG[k.id])}><i>✓</i><span><b>${k.name}</b><em>${k.note}</em></span></button>`).join('')}</div>
+ <h4 class="bk-h">Where?</h4><div class="bk-vtiles">${VEN.map(v=>`<button class="bk-tile v ${st.venue===v?'on':''}" data-ven="${v}" ${bg(VIMG[v])}><i>✓</i><span><b>${v}</b><em>${VADD[v]}</em></span></button>`).join('')}</div>
+ <h4 class="bk-h">When? <span class="bk-month">${sd.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</span></h4>
  <div class="bk-days">${days}</div>
  ${ss.map(s=>{const lc=s.left===0?'full':s.left<=3?'low':'',lt=s.left===0?'Full · join waiting list':s.left<=3?'Only '+s.left+' left':s.left+' places';
   return `<button class="bk-ses ${st.ses===s.id?'on':''} ${s.left===0?'full':''}" data-ses="${s.id}"><div class="t">${s.time}</div><div><h4>${s.title}</h4><small>${s.sub} · ${st.venue}</small></div><div class="rt"><span class="bk-left ${lc}">${lt}</span> <span class="bk-price">${money(s.price)}</span></div></button>`}).join('')||'<p>No sessions this day.</p>'}

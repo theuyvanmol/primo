@@ -90,3 +90,15 @@
 .bk-minelink{text-align:center;margin-top:18px}.bk-minelink button{background:none;border:0;color:#00223a;font-weight:700;text-decoration:underline;cursor:pointer;font-size:15px}
 @media(max-width:860px){.bk-cards{grid-template-columns:1fr}.bk-pc .ph{height:200px}.bk-why{grid-template-columns:1fr 1fr}.bk-pc .bk-btn{align-self:stretch}.bk-hero p{font-size:16px}}
 #bk.on{animation:bkin .45s cubic-bezier(.2,.8,.2,1)}@keyframes bkin{from{opacity:0;transform:scale(.96) translateY(24px)}to{opacity:1;transform:none}}
+
+.bk-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:6px}
+.bk-vtiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}
+.bk-tile{position:relative;height:170px;border:3px solid transparent;border-radius:20px;overflow:hidden;background-size:cover;background-position:center;cursor:pointer;text-align:left;padding:0;color:#fff;font-family:inherit;transition:transform .25s,box-shadow .25s}
+.bk-tile.v{height:120px}.bk-tile:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,34,58,.2)}
+.bk-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,34,58,.88))}
+.bk-tile span{position:absolute;left:12px;right:12px;bottom:10px;z-index:1}.bk-tile b{display:block;font:700 16px Manrope,Outfit,sans-serif;line-height:1.15}.bk-tile em{display:block;font-style:normal;font-size:12px;color:#d8f1f8;margin-top:3px}
+.bk-tile i{position:absolute;top:10px;right:10px;z-index:1;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.85);color:transparent;display:grid;place-items:center;font-style:normal;font-size:15px;font-weight:700}
+.bk-tile.on{border-color:#fee003;box-shadow:0 0 0 3px #fee003}.bk-tile.on i{background:#fee003;color:#00223a}
+.bk-h{font-size:18px!important;margin:20px 0 10px!important}.bk-month{font:600 15px Figtree,'DM Sans',sans-serif;color:#309985;margin-left:6px}
+.bk-day{min-width:84px;padding:12px 8px;border-radius:18px}.bk-day strong{font-size:28px;line-height:1.1}.bk-day small{display:block;font-size:13px}.bk-day .mo{text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:700}
+@media(max-width:860px){.bk-tiles{grid-template-columns:1fr 1fr}.bk-tile{height:140px}.bk-tile:first-child{grid-column:1/-1}.bk-tile.v{height:100px}.bk-day{min-width:72px}}
