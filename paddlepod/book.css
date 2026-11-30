@@ -89,3 +89,4 @@
 .bk-why div{background:#fff;border-radius:18px;padding:16px;font-size:14px;color:#5c788b}.bk-why b{display:block;font:700 17px Outfit,sans-serif;color:#00223a;margin-bottom:2px}
 .bk-minelink{text-align:center;margin-top:18px}.bk-minelink button{background:none;border:0;color:#00223a;font-weight:700;text-decoration:underline;cursor:pointer;font-size:15px}
 @media(max-width:860px){.bk-cards{grid-template-columns:1fr}.bk-pc .ph{height:200px}.bk-why{grid-template-columns:1fr 1fr}.bk-pc .bk-btn{align-self:stretch}.bk-hero p{font-size:16px}}
+#bk.on{animation:bkin .45s cubic-bezier(.2,.8,.2,1)}@keyframes bkin{from{opacity:0;transform:scale(.96) translateY(24px)}to{opacity:1;transform:none}}
