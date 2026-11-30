@@ -175,6 +175,9 @@ for v in PAGES:
   else:doc+=''.join('<script src="'+prefix+'assets/'+f+'" defer></script>' for f in ['catalogue.js','workspace-state.js','marketplace.js'])
  if v['extra'].get('ohc'):doc+='<script src="'+prefix+'assets/off-hours.js" defer></script>'
  doc+='<script src="'+prefix+'assets/pages.js" defer></script><script src="'+prefix+'assets/liquid-glass.js" defer></script>'+('' if v['extra'].get('ohc') or path.startswith('portal') else '<script src="'+prefix+'assets/curate.js" defer></script>')+AGENT_TAG(prefix,path)+'</body></html>'
+ if path=='work/':
+  from our_work_hero import apply as apply_work_hero
+  doc=apply_work_hero(doc)
  dest=ROOT/path/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(stamp_assets(doc))
  manifest.append({'path':path,'title':v['title'],'description':v['description'],'h1':v['h1'],'indexable':not v['extra'].get('private',False),'type':'article' if v['extra'].get('article') else 'service' if v['extra'].get('service') else 'page'})
 
