@@ -68,3 +68,24 @@
 }
 
 @media(max-width:860px){.bk-top .tag{font-size:9px;padding:3px 7px;white-space:nowrap}.bk-top img{height:24px}.bk-steps{padding:10px 14px}}
+
+.bk-body.land{grid-template-columns:1fr;max-width:1100px}
+.bk-hero{text-align:center;padding:18px 0 26px}.bk-hero .eyebrow{color:#309985;font-weight:700;letter-spacing:.14em;font-size:12px;margin-bottom:8px}
+.bk-hero h2{font-size:clamp(32px,5vw,52px);line-height:1.05}.bk-hero p{color:#5c788b;font-size:18px;margin:12px auto 0;max-width:560px}
+.bk-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bk-pc{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 14px 44px rgba(0,34,58,.1);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.bk-pc:hover{transform:translateY(-6px);box-shadow:0 22px 56px rgba(0,34,58,.16)}
+.bk-pc .ph{height:260px;background-size:cover;background-position:center;position:relative;transition:background-size .6s}
+.bk-pc .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,34,58,.5))}
+.bk-pc .ph span{position:absolute;left:18px;bottom:16px;z-index:1;background:#fee003;color:#00223a;font-weight:700;font-size:13px;padding:6px 12px;border-radius:99px}
+.bk-pc .bd{padding:24px;display:flex;flex-direction:column;flex:1}.bk-pc h3{font-size:26px}.bk-pc .bd>p{color:#5c788b;margin:6px 0 14px}
+.bk-pc ul{list-style:none;margin:0 0 20px;padding:0;flex:1}
+.bk-pc li button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;border-bottom:1px solid #eaf3f7;padding:12px 4px;font:600 16px Figtree,sans-serif;color:#00223a;cursor:pointer;text-align:left;min-height:48px;border-radius:8px}
+.bk-pc li button:hover{background:#f3fbfe}
+.bk-pc li i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#03bedb;color:#fff;display:grid;place-items:center;font-size:12px;flex:none}
+.bk-pc li em{margin-left:auto;font-style:normal;color:#03bedb;font-size:22px}
+.bk-pc .bk-btn{align-self:flex-start}
+.bk-why{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.bk-why div{background:#fff;border-radius:18px;padding:16px;font-size:14px;color:#5c788b}.bk-why b{display:block;font:700 17px Outfit,sans-serif;color:#00223a;margin-bottom:2px}
+.bk-minelink{text-align:center;margin-top:18px}.bk-minelink button{background:none;border:0;color:#00223a;font-weight:700;text-decoration:underline;cursor:pointer;font-size:15px}
+@media(max-width:860px){.bk-cards{grid-template-columns:1fr}.bk-pc .ph{height:200px}.bk-why{grid-template-columns:1fr 1fr}.bk-pc .bk-btn{align-self:stretch}.bk-hero p{font-size:16px}}

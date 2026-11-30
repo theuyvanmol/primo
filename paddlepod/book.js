@@ -17,7 +17,7 @@ const VEN=['Killingworth','Shiremoor'];
 const KIDS=[{id:'k1',n:'Sam',a:'14 months',stage:'Babies'},{id:'k2',n:'Ava',a:'3 years',stage:'Pre-school'},{id:'k3',n:'Mia',a:'7 years',stage:'Juniors'}];
 let st,mine=[];
 try{mine=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
-function fresh(o){return Object.assign({step:0,kind:'lesson',venue:'Killingworth',day:0,ses:null,kids:[],adults:1,done:null},o||{})}
+function fresh(o){return Object.assign({step:0,kind:'lesson',venue:'Killingworth',day:0,ses:null,kids:[],adults:1,done:null,land:!o},o||{})}
 const money=n=>n===0?'Free':'£'+n.toFixed(2);
 function dateOf(i){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);return d}
 function seed(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
@@ -37,6 +37,18 @@ function sum(){const s=sel(),d=dateOf(st.day),k=KINDS.find(x=>x.id===st.kind);
  <div class="ln"><span>Booking fee</span><span>£0.00</span></div>
  <div class="ln tot"><span>Total</span><span>${money(total())}</span></div>
  <p class="em">No booking fee. The current system adds 4% + 20p to every pay-as-you-go booking.</p></div>`}
+function sLand(){
+ const li=(k,t)=>`<li><button data-pick="${k}"><i>✓</i>${t}<em>›</em></button></li>`;
+ return `<div class="bk-hero"><div class="eyebrow">BOOK ONLINE</div><h2>Pick your booking</h2><p>Lessons and pay-as-you-go sessions, all in one place. Pick, pay and you are done.</p></div>
+ <div class="bk-cards">
+ <article class="bk-pc"><div class="ph" style="background-image:url(/paddlepod/assets/32a381c179.webp)"><span>Weekly classes</span></div><div class="bd"><h3>Learn to swim classes</h3><p>The PaddlePod Learn to Swim Journey, from first splashes to confident swimmers.</p>
+ <ul>${li('lesson','Nemo Babies (0 to 18 months)')}${li('lesson','Nemo Toddlers (18 to 36 months)')}${li('lesson','Nemo Pre-school (3 to 4 years)')}${li('lesson','Nemo Juniors, stages 1 to 10 and beyond')}${li('lesson','Junior SwimFit')}</ul>
+ <button class="bk-btn" data-pick="lesson">Book a class</button></div></article>
+ <article class="bk-pc"><div class="ph" style="background-image:url(/paddlepod/assets/442360ac33.webp)"><span>Pay as you go</span></div><div class="bd"><h3>Swim and sensory sessions</h3><p>Drop in when it suits you. Choose a time, pay, and turn up.</p>
+ <ul>${li('open','Open swims')}${li('family','Family swims')}${li('sensory','Pool sensory sessions')}${li('play','Play and sensory room')}${li('open','Gift vouchers')}</ul>
+ <button class="bk-btn" data-pick="open">Book a session</button></div></article></div>
+ <div class="bk-why"><div><b>£0 booking fee</b>Today: 4% + 20p on every booking.</div><div><b>One place</b>No separate sites for classes and sessions.</div><div><b>Move or cancel</b>Tap in My bookings, no emails.</div><div><b>Saved swimmers</b>Add them once, book in two taps.</div></div>
+ ${mine.length?`<p class="bk-minelink">You have ${mine.length} booking${mine.length>1?'s':''} in this browser. <button data-pick="mine">View my bookings</button></p>`:''}`}
 function steps(){return ['Choose','Who’s coming','Check & pay','Done'].map((x,i)=>`<span class="${i===st.step?'on':i<st.step?'done':''}"><b>${i<st.step?'✓':i+1}</b>${x}</span>`).join('')}
 function sChoose(){
  const ss=sessions(),days=Array.from({length:10},(_,i)=>{const d=dateOf(i);return `<button class="bk-day ${st.day===i?'on':''}" data-day="${i}">${d.toLocaleDateString('en-GB',{weekday:'short'})}<strong>${d.getDate()}</strong></button>`}).join('');
@@ -47,7 +59,7 @@ function sChoose(){
  <div class="bk-days">${days}</div>
  ${ss.map(s=>{const lc=s.left===0?'full':s.left<=3?'low':'',lt=s.left===0?'Full · join waiting list':s.left<=3?'Only '+s.left+' left':s.left+' places';
   return `<button class="bk-ses ${st.ses===s.id?'on':''} ${s.left===0?'full':''}" data-ses="${s.id}"><div class="t">${s.time}</div><div><h4>${s.title}</h4><small>${s.sub} · ${st.venue}</small></div><div class="rt"><span class="bk-left ${lc}">${lt}</span> <span class="bk-price">${money(s.price)}</span></div></button>`}).join('')||'<p>No sessions this day.</p>'}
- <div class="bk-row"><button class="bk-btn" data-go="1" ${sel()?'':'disabled'}>${sel()&&sel().left===0?'Join the waiting list':'Continue'}</button></div></div>
+ <div class="bk-row"><button class="bk-btn alt" data-back="1">Back</button><button class="bk-btn" data-go="1" ${sel()?'':'disabled'}>${sel()&&sel().left===0?'Join the waiting list':'Continue'}</button></div></div>
  <div class="bk-card"><h3>Not sure which class?</h3><p class="s">Tell us your child’s age and we will point you to the right stage. Staff see the same answers in the PaddlePod system.</p><button class="bk-btn alt" data-help="1">Help me choose</button></div>`}
 function sWho(){
  const lesson=st.kind==='lesson',fam=st.kind==='family';
@@ -74,7 +86,7 @@ function sDone(){
  ${mine.length?`<div class="bk-card"><h3>My bookings (this browser)</h3><div class="bk-mine">${mine.slice(0,5).map(m=>`<div><b>${m.what}</b> · ${m.when} · ${m.venue}<br><small>${m.ref} · ${m.who}</small></div>`).join('')}</div></div>`:''}`}
 function draw(){
  const el=$('#bk');
- el.innerHTML=`<div class="bk-top"><img src="/paddlepod/assets/acce82d7b9.png" alt="PaddlePod"><span class="tag">BOOKING PREVIEW · DEMO DATA</span><span class="sp"></span><button class="bk-x" aria-label="Close booking" data-close="1">×</button></div><div class="bk-steps">${steps()}</div><div class="bk-body"><div class="bk-main">${[sChoose,sWho,sPay,sDone][st.step]()}</div><div class="bk-side">${st.step<3?sum():''}</div></div>`;
+ el.innerHTML=`<div class="bk-top"><img src="/paddlepod/assets/acce82d7b9.png" alt="PaddlePod"><span class="tag">BOOKING PREVIEW · DEMO DATA</span><span class="sp"></span><button class="bk-x" aria-label="Close booking" data-close="1">×</button></div>${st.land?'':`<div class="bk-steps">${steps()}</div>`}<div class="bk-body ${st.land?'land':''}"><div class="bk-main">${st.land?sLand():[sChoose,sWho,sPay,sDone][st.step]()}</div><div class="bk-side">${st.land||st.step>2?'':sum()}</div></div>`;
  const m=$('.bk-body',el);if(m)m.scrollTop=0}
 function open(o){st=fresh(o);let e=$('#bk');if(!e){e=document.createElement('div');e.id='bk';e.setAttribute('role','dialog');e.setAttribute('aria-modal','true');document.body.appendChild(e);bind(e)}e.classList.add('on');document.documentElement.style.overflow='hidden';draw()}
 function close(){const e=$('#bk');if(e)e.classList.remove('on');document.documentElement.style.overflow=''}
@@ -84,6 +96,8 @@ function ics(b){const d=dateOf(b.day),[h,m]=b.time.split(':');d.setHours(+h,+m);
 function bind(e){
  e.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;const D=t.dataset;
   if(D.close)return close();
+  if(D.pick){if(D.pick==='mine'){st.land=false;st.step=3;st.done=mine[0];return draw()}st.land=false;st.kind=D.pick;st.ses=null;return draw()}
+  if(D.back){st.land=true;return draw()}
   if(D.kind){st.kind=D.kind;st.ses=null;return draw()}
   if(D.ven){st.venue=D.ven;st.ses=null;return draw()}
   if(D.day){st.day=+D.day;st.ses=null;return draw()}
