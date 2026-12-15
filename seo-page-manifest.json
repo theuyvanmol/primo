@@ -54,40 +54,72 @@
   },
   {
     "path": "work/",
-    "title": "Our Work: Education, Hospitality & Lifestyle Brands | PRIMO",
-    "description": "Explore PRIMO client overviews across education, hospitality, tattoo culture and destinations, including British Learning Centre, Geisha and KONG.",
+    "title": "Our Work: Websites & Marketing Case Studies, UK & Thailand | PRIMO",
+    "description": "Case studies from PRIMO Group: ecommerce, restaurant and education websites and marketing for KONG Tattoo Care UK and Thailand, Replica Landscapes, Geisha and more.",
     "h1": "Different worlds. One creative approach.",
     "indexable": true,
     "type": "page"
   },
   {
-    "path": "work/british-learning-centre/",
-    "title": "British Learning Centre — Client Overview | PRIMO Group",
-    "description": "Explore PRIMO’s education marketing perspective for British Learning Centre, connecting brand storytelling, useful content and digital journeys.",
-    "h1": "British Learning Centre",
+    "path": "work/kong-tattoo-care-uk/",
+    "title": "KONG Tattoo Care UK: Ecommerce Website & Marketing | PRIMO Group",
+    "description": "How PRIMO built the KONG Tattoo Care UK ecommerce website, campaign imagery and search-ready product pages for UK tattoo artists and customers.",
+    "h1": "KONG Tattoo Care UK",
     "indexable": true,
     "type": "page"
   },
   {
-    "path": "work/geisha/",
-    "title": "Geisha Asia & Fusion — Client Overview | PRIMO Group",
-    "description": "Explore PRIMO’s restaurants & hospitality marketing perspective for Geisha Asia & Fusion, connecting brand storytelling, useful content and digital journeys.",
-    "h1": "Geisha Asia & Fusion",
+    "path": "work/kong-tattoo-care-thailand/",
+    "title": "KONG Tattoo Care Thailand: Storefront, Studio Partners & Content | PRIMO",
+    "description": "PRIMO built the KONG Tattoo Care Thailand storefront and partner-studio content, connecting tattoo studios in Pattaya and beyond with aftercare and merchandise.",
+    "h1": "KONG Tattoo Care Thailand",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "work/kong-tattoo-care/",
-    "title": "KONG Tattoo Care — Client Overview | PRIMO Group",
-    "description": "Explore PRIMO’s lifestyle & tattoo culture marketing perspective for KONG Tattoo Care, connecting brand storytelling, useful content and digital journeys.",
+    "title": "KONG Tattoo Care Website Design & Brand Content | PRIMO Group",
+    "description": "PRIMO designs websites and campaign content for KONG Tattoo Care, a tattoo aftercare brand operating in the UK and Thailand.",
     "h1": "KONG Tattoo Care",
     "indexable": true,
     "type": "page"
   },
   {
+    "path": "work/replica-landscapes/",
+    "title": "Replica Landscapes: Ecommerce Website & SEO Migration | PRIMO Group",
+    "description": "PRIMO is rebuilding the Replica Landscapes artificial plants and trees catalogue as a fast, search-friendly UK ecommerce website.",
+    "h1": "Replica Landscapes",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/geisha/",
+    "title": "Geisha Asia & Fusion: Restaurant Website & Marketing | PRIMO Group",
+    "description": "PRIMO designs the Geisha Asia and Geisha Fusion restaurant website, menus, specials and promotions, with an immersive dark design and clear booking routes.",
+    "h1": "Geisha Asia & Fusion",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/thebay/",
+    "title": "THE BAY: Website, Booking & Voucher System | PRIMO Group",
+    "description": "PRIMO redesigned the THE BAY website and built a booking flow, gift voucher experience and customer portal for a family swimming, learning and cafe venue.",
+    "h1": "THE BAY",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/british-learning-centre/",
+    "title": "British Learning Centre: Education Marketing & Websites | PRIMO Group",
+    "description": "PRIMO supports British Learning Centre with parent-focused content, programme pages and advertising, including booklets and winter camp promotion.",
+    "h1": "British Learning Centre",
+    "indexable": true,
+    "type": "page"
+  },
+  {
     "path": "work/grand-ho-tram/",
-    "title": "The Grand Ho Tram & The Bluffs — Client Overview | PRIMO Group",
-    "description": "Explore PRIMO’s resort & golf hospitality marketing perspective for The Grand Ho Tram & The Bluffs, connecting brand storytelling, useful content and digital journeys.",
+    "title": "The Grand Ho Tram & The Bluffs: Destination Marketing | PRIMO Group",
+    "description": "PRIMO plans destination marketing for The Grand Ho Tram and The Bluffs, connecting resort and golf storytelling with paid media, content and search.",
     "h1": "The Grand Ho Tram & The Bluffs",
     "indexable": true,
     "type": "page"

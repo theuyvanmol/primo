@@ -5,33 +5,30 @@ sys.path.insert(0,str(pathlib.Path(__file__).parent))
 from orbit_ui import orbit_ui
 
 CARDS=[ # image, title, role, avatar focus
- ('products/velora/city.webp','Velora','Website template · Marketplace','60% 50%'),
- ('off-hours/campaign-v2.webp','Off Hours Club','Apparel brand concept','70% 40%'),
- ('products/auren/architecture.webp','Auren','Website template · Marketplace','55% 40%'),
- ('products/inkvoid/hero.webp','Ink Void','Portfolio template · Marketplace','50% 25%'),
- ('previews/northline/assets/hero.webp','Northline','Website template · Marketplace','60% 55%'),
- ('primo-global-hero-clean.webp','Global brand world','Concept imagery','35% 45%'),
- ('off-hours/after-hours-v2.webp','After Hours Tee','Off Hours Club · Apparel','50% 40%'),
- ('previews/northline/assets/vessel.webp','Northline Care','Lifestyle brand concept','45% 45%'),
+ ('team/team-1-sm.webp','Website builds','PRIMO team · Live review','50% 30%'),
+ ('team/team-3-sm.webp','Strategy sessions','PRIMO team · Planning','50% 35%'),
+ ('team/team-2-sm.webp','Client workshops','PRIMO team · Collaboration','50% 30%'),
+ ('team/team-4-sm.webp','Design reviews','PRIMO team · Creative','50% 30%'),
+ ('team/team-5-sm.webp','Launch day','PRIMO team · Delivery','50% 30%'),
 ]
 SVC={
- 'digital-marketing':dict(name='Digital Marketing',line='Turn insights into real growth across every digital channel.',tags=['Strategy','Social','Email','Analytics'],cover='off-hours/campaign-v2.webp',grid=['off-hours/collection.webp','off-hours/essentials.webp','off-hours/after-hours-v2.webp','products/velora/city.webp'],items=[('Campaign strategy','Goals, audience and channel plan'),('Social & content','Creative that fits each platform'),('Reporting','Clear numbers tied to goals')]),
- 'website-development':dict(name='Website Development',line='High-performance websites built for business results.',tags=['Design','Development','Speed','Conversion'],cover='previews/northline/assets/hero.webp',grid=['products/auren/architecture.webp','previews/northline/assets/form.webp','products/inkvoid/hero.webp','previews/northline/assets/vessel.webp'],items=[('Design & build','Fast, accessible, on-brand'),('E-commerce','Stores that are simple to run'),('Care & growth','Updates, speed and tracking')]),
- 'seo-content':dict(name='SEO & Content',line='Be found. Be chosen. Be ahead.',tags=['SEO','Content','Search','Authority'],cover='primo-global-hero-clean.webp',grid=['photo-1497366811353-6870744d04b2.jpg','photo-1519389950473-47ba0277781c.jpg','photo-1499951360447-b19be8fe80f5.webp','photo-1552664730-d307ca884978.jpg'],items=[('Search strategy','Keywords that match real intent'),('Content that ranks','Pages and articles worth reading'),('Technical SEO','Structure search engines can trust')]),
- 'paid-advertising':dict(name='Advertising',line='Smarter ads. Bigger opportunities.',tags=['Paid social','Search ads','Creative','Reporting'],cover='photo-1519608487953-e999c86e7455.webp',grid=['photo-1529139574466-a303027c1d8b.webp','off-hours/essentials.webp','photo-1519608487953-e999c86e7455.webp','off-hours/campaign-v2.webp'],items=[('Paid social','Meta, TikTok and more'),('Search & display','Reach people who are looking'),('Optimisation','Test, learn and scale')]),
- 'ai-automation':dict(name='AI Solutions',line='Innovative AI to unlock your next growth.',tags=['Automation','AI assistants','Workflows','Insights'],cover='photo-1531297484001-80022131f5a1.jpg',grid=['photo-1531297484001-80022131f5a1.jpg','photo-1558655146-9f40138edfeb.webp','primo-global-hero-clean.webp','photo-1499951360447-b19be8fe80f5.webp'],items=[('Marketing automation','Less manual work, faster follow-up'),('AI assistants','Helpful, on-brand and supervised'),('Insight dashboards','See what is working at a glance')]),
+ 'digital-marketing':dict(name='Digital Marketing',line='Turn insights into real growth across every digital channel.',tags=['Strategy','Social','Email','Analytics'],cover='svc/kong-street-team.webp',grid=['svc/kong-defend.webp', 'svc/geisha-cocktails.webp', 'svc/kong-scan-to-win.webp', 'svc/geisha-brunch.webp'],items=[('Campaign strategy','Goals, audience and channel plan'),('Social & content','Creative that fits each platform'),('Reporting','Clear numbers tied to goals')]),
+ 'website-development':dict(name='Website Development',line='High-performance websites built for business results.',tags=['Design','Development','Speed','Conversion'],cover='svc/web-kong.webp',grid=['svc/web-geisha.webp', 'svc/web-replica.webp', 'svc/web-phone.webp', 'svc/replica-living-wall.webp'],items=[('Design & build','Fast, accessible, on-brand'),('E-commerce','Stores that are simple to run'),('Care & growth','Updates, speed and tracking')]),
+ 'seo-content':dict(name='SEO & Content',line='Be found. Be chosen. Be ahead.',tags=['SEO','Content','Search','Authority'],cover='svc/seo-kong.webp',grid=['svc/seo-geisha.webp', 'svc/seo-replica.webp', 'svc/seo-report.webp', 'svc/kong-glow-studio.webp'],items=[('Search strategy','Keywords that match real intent'),('Content that ranks','Pages and articles worth reading'),('Technical SEO','Structure search engines can trust')]),
+ 'paid-advertising':dict(name='Advertising',line='Smarter ads. Bigger opportunities.',tags=['Paid social','Search ads','Creative','Reporting'],cover='svc/ads-kong.webp',grid=['svc/ads-geisha.webp', 'svc/ads-google.webp', 'svc/ads-street.webp', 'svc/kong-renew.webp'],items=[('Paid social','Meta, TikTok and more'),('Search & display','Reach people who are looking'),('Optimisation','Test, learn and scale')]),
+ 'ai-automation':dict(name='AI Solutions',line='Innovative AI to unlock your next growth.',tags=['Automation','AI assistants','Workflows','Insights'],cover='svc/ai-flow.webp',grid=['svc/ai-chat.webp', 'svc/ai-dash.webp', 'svc/geisha-room.webp', 'svc/geisha-daytime.webp'],items=[('Marketing automation','Less manual work, faster follow-up'),('AI assistants','Helpful, on-brand and supervised'),('Insight dashboards','See what is working at a glance')]),
 }
 ORDER=['digital-marketing','website-development','seo-content','paid-advertising','ai-automation']
 # flying hero cards: x% , y% , rotation, fly-out dx, dy, extra rotation
-POS=[(2,10,-6,-520,-60,-14),(14,2,4,-380,-220,10),(3,46,5,-560,40,-12),(15,40,-4,-300,180,8),
-     (80,6,5,520,-80,12),(70,16,-5,360,-200,-10),(82,48,-4,560,60,12),(70,52,6,300,200,-8)]
+POS=[(1,5,-6,-520,-60,-14),(3,37,4,-380,60,10),(1,68,-4,-560,160,-12),
+     (85,9,5,520,-80,12),(84,50,-5,520,100,-10)]
 NOTES=[('#b3efbd',-4,'I use 3 different agencies for ads, SEO and the website.'),('#d3bdff',2,'The campaign report arrived three weeks late.'),
        ('#ffafa3',-2,'Nobody can tell me what the budget actually did.'),('#ffe299',4,'Every agency needs the same brief again.'),
        ('#b3f4ef',-3,'How do I know the website will convert?'),('#cfd8d3',-8,'Another quotation to wait for…'),('#d3bdff',7,'I hate surprise invoices…')]
 
 def fcard(i,c):
     img,t,role,f=c;x,y,r,dx,dy,rr=POS[i]
-    return ('<span class="fc" style="--x:%d%%;--y:%d%%;--r:%d;--dx:%d;--dy:%d;--rr:%d;--i:%d"><span class="fc-img"><img src="assets/%s" alt="" loading="eager" decoding="async"></span><span class="fc-t"><span class="fc-av"><img src="assets/%s" alt="" style="object-position:%s"></span><b>%s</b><small>%s</small></span></span>')%(x,y,r,dx,dy,rr,i,img,img,f,esc(t),esc(role))
+    return ('<span class="fc" style="--x:%d%%;--y:%d%%;--r:%d;--dx:%d;--dy:%d;--rr:%d;--i:%d"><span class="fc-img"><img src="assets/%s" alt="%s — PRIMO team at work" loading="eager" decoding="async"></span><span class="fc-t"><span class="fc-av"><img src="assets/%s" alt="" style="object-position:%s"></span><b>%s</b><small>%s</small></span></span>')%(x,y,r,dx,dy,rr,i,img.replace('-sm',''),esc(t),img,f,esc(t),esc(role))
 
 def svc_vis(slug):
     if slug=='digital-marketing':
@@ -61,7 +58,7 @@ def build(NAV,SERVICES,PROJECTS,client_art,SEO,FAVICONS,ANALYTICS,SCRIPT):
     nav=''.join('<a href="%s">%s</a>'%(r,n) for r,n in NAV)
     fl=''.join(fcard(i,c) for i,c in enumerate(CARDS))
     chips=''.join('<span class="chip">%s%s</span>'%(client_art(p['logo'],''),esc(p['name'])) for p in PROJECTS)*4
-    avatars=''.join('<span style="--o:%d"><img src="assets/%s" alt=""></span>'%(k,c[0]) for k,c in enumerate([CARDS[0],CARDS[1],CARDS[3],CARDS[4],CARDS[6]]))
+    avatars=''.join('<span style="--o:%d"><img src="assets/%s" alt=""></span>'%(k,c[0]) for k,c in enumerate(CARDS))
     side='';panes=''
     for k,slug in enumerate(ORDER):
         d=SVC[slug]

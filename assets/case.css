@@ -1,0 +1,61 @@
+/* Case-study pages: editorial layout, calm motion */
+.cs{--cs-ink:#f3ede4;--cs-mute:#b9ae9f;--cs-line:#ffffff1f;color:var(--cs-ink)}
+.cs .wrap{width:min(1240px,92vw);margin:0 auto}
+.cs-hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:#0d0d0b}
+.cs-hero-img{position:absolute;inset:0;margin:0}
+.cs-hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:csZoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.cs-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d0d0bf2 0,#0d0d0b99 38%,#0d0d0b26 72%,#0d0d0b66 100%)}
+.cs-hero-logo{display:flex;align-items:flex-start;justify-content:flex-end;padding:150px 10vw 0 0;background:var(--bg,#1b1a17)}
+.cs-hero-logo .page-client-art{width:min(460px,60vw);height:auto;max-height:240px;margin:0;opacity:.95}
+.cs-hero-logo::after{background:radial-gradient(ellipse at 50% 40%,#ffffff12,transparent 60%),linear-gradient(0deg,#0d0d0bcc 0,#0d0d0b00 60%)}
+.cs-hero-in{position:relative;z-index:2;padding:150px 0 64px}
+.cs-hero-in .page-breadcrumbs{margin-bottom:34px}
+.cs-kicker{font-size:12px;letter-spacing:.22em;color:#e5bb85;margin:0 0 16px;font-weight:600}
+.cs-hero h1{font-size:clamp(42px,7.4vw,112px);line-height:.98;letter-spacing:-.02em;margin:0 0 22px;max-width:15ch;animation:csUp 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.cs-sub{font-size:clamp(17px,1.5vw,22px);line-height:1.5;max-width:660px;color:#e9e0d3;margin:0;animation:csUp 1s .3s cubic-bezier(.2,.7,.2,1) both}
+.cs-facts{border-top:1px solid var(--cs-line);border-bottom:1px solid var(--cs-line);background:#12120f}
+.cs-facts dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0}
+.cs-facts dl>div{padding:28px 24px 28px 0;border-right:1px solid var(--cs-line);margin-right:24px}
+.cs-facts dl>div:last-child{border:0}
+.cs-facts dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--cs-mute);margin-bottom:8px}
+.cs-facts dd{margin:0;font-size:17px;line-height:1.4}
+.cs-intro{padding:clamp(70px,10vw,140px) 0 clamp(40px,6vw,80px)}
+.cs-intro .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(30px,6vw,100px);align-items:start}
+.cs-lead{font-size:clamp(28px,3.5vw,52px);line-height:1.12;letter-spacing:-.015em;margin:0;font-weight:500}
+.cs-copy p{font-size:18px;line-height:1.75;color:#d9d0c3;margin:0 0 20px}
+.cs-mosaic{padding:0 0 clamp(60px,8vw,110px)}
+.cs-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,22px)}
+.cs-m{margin:0;overflow:hidden;border-radius:6px;background:#1b1a17;position:relative}
+.cs-m img{width:100%;height:100%;object-fit:cover;display:block;transform:translateY(var(--py,0px)) scale(1.08);will-change:transform}
+.cs-m1{grid-column:1/8;aspect-ratio:16/11}.cs-m2{grid-column:8/13;aspect-ratio:4/5}
+.cs-m3{grid-column:1/6;aspect-ratio:4/5}.cs-m4{grid-column:6/13;aspect-ratio:16/11}
+.cs-m5{grid-column:1/7;aspect-ratio:4/3}.cs-m6{grid-column:7/13;aspect-ratio:4/3}
+.cs-grid.n4 .cs-m3{grid-column:1/8;aspect-ratio:16/11}.cs-grid.n4 .cs-m4{grid-column:8/13;aspect-ratio:4/5}
+.cs-feature{padding:clamp(50px,8vw,110px) 0;background:#f3ede4;color:#171612}
+.cs-feature .cs-kicker{color:#8a5a22}.cs-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.cs-feature h2,.cs-did h2,.cs-services h2,.cs-more h2{font-size:clamp(30px,4vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 20px}
+.cs-feature p{font-size:18px;line-height:1.7;color:#4a463e}
+.cs-points{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
+.cs-points li{padding:15px 0 15px 34px;border-top:1px solid #0000001f;position:relative;font-size:17px}
+.cs-points li::before{content:"";position:absolute;left:4px;top:23px;width:12px;height:6px;border-left:2px solid #8a5a22;border-bottom:2px solid #8a5a22;transform:rotate(-45deg)}
+.cs-feat-img{margin:0;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:#ddd}
+.cs-feat-img img{width:100%;height:100%;object-fit:cover}
+.cs-strip{padding:clamp(40px,6vw,80px) 0;overflow:hidden}
+.cs-strip-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw;scrollbar-width:thin}
+.cs-s{flex:0 0 min(78vw,820px);margin:0;scroll-snap-align:center;border-radius:6px;overflow:hidden}
+.cs-s img{width:100%;height:auto;display:block}
+.cs-did{padding:clamp(60px,8vw,110px) 0}
+.cs-did .cs-points li{border-top:1px solid var(--cs-line);font-size:20px}
+.cs-did .cs-points li::before{border-color:#e5bb85}
+.cs-services{padding:0 0 clamp(60px,8vw,110px)}
+.cs-more{padding:clamp(50px,7vw,100px) 0;border-top:1px solid var(--cs-line)}
+.cs-more ul{list-style:none;padding:0;margin:20px 0 30px}
+.cs-more li a{display:grid;grid-template-columns:1.2fr 1fr 40px;gap:20px;align-items:center;padding:22px 0;border-top:1px solid var(--cs-line);color:inherit;text-decoration:none;transition:padding .35s ease,color .35s}
+.cs-more li:last-child a{border-bottom:1px solid var(--cs-line)}
+.cs-more li a:hover,.cs-more li a:focus-visible{padding-left:14px;color:#e5bb85}
+.cs-more-n{font-size:clamp(22px,2.6vw,36px)}.cs-more-s{color:var(--cs-mute);font-size:15px}.cs-more-a{text-align:right;font-size:22px}
+.page-motion .cs-r{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.page-motion .cs-r.in{opacity:1;transform:none}
+@keyframes csZoom{to{transform:scale(1)}}@keyframes csUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.cs-facts dl{grid-template-columns:1fr 1fr}.cs-facts dl>div{border:0;margin:0;padding:20px 12px 20px 0}.cs-intro .wrap,.cs-two{grid-template-columns:1fr}.cs-grid,.cs-grid.n4{grid-template-columns:1fr}.cs-m1,.cs-m2,.cs-m3,.cs-m4,.cs-m5,.cs-m6,.cs-grid.n4 .cs-m3,.cs-grid.n4 .cs-m4{grid-column:1/-1;aspect-ratio:4/3}.cs-hero-logo{justify-content:center;padding:130px 0 0}.cs-more li a{grid-template-columns:1fr 30px}.cs-more-s{display:none}.cs-hero{min-height:84vh}}
+@media(prefers-reduced-motion:reduce){.cs-hero-img img,.cs-hero h1,.cs-sub{animation:none;transform:none}.page-motion .cs-r{opacity:1;transform:none;transition:none}.cs-m img{transform:none!important}.cs-more li a{transition:none}}

@@ -1,8 +1,8 @@
 {
-  "html_pages": 48,
-  "indexable_pages": 35,
-  "checked_local_references": 2466,
-  "sitemap_urls": 35,
+  "html_pages": 52,
+  "indexable_pages": 39,
+  "checked_local_references": 2813,
+  "sitemap_urls": 39,
   "errors": [
     "404.html: missing /_vercel/insights/script.js",
     "index.html: missing /_vercel/insights/script.js",
@@ -23,6 +23,10 @@
     "work/british-learning-centre/index.html: missing /_vercel/insights/script.js",
     "work/kong-tattoo-care/index.html: missing /_vercel/insights/script.js",
     "work/geisha/index.html: missing /_vercel/insights/script.js",
+    "work/replica-landscapes/index.html: missing /_vercel/insights/script.js",
+    "work/kong-tattoo-care-thailand/index.html: missing /_vercel/insights/script.js",
+    "work/kong-tattoo-care-uk/index.html: missing /_vercel/insights/script.js",
+    "work/thebay/index.html: missing /_vercel/insights/script.js",
     "hub/brand-strategy-before-channels/index.html: missing /_vercel/insights/script.js",
     "hub/marketing-reporting-that-leads-to-action/index.html: missing /_vercel/insights/script.js",
     "hub/website-conversion-checklist/index.html: missing /_vercel/insights/script.js",
@@ -78,8 +82,8 @@
     },
     {
       "page": "work/index.html",
-      "title": 59,
-      "description": 146
+      "title": 66,
+      "description": 164
     },
     {
       "page": "off-hours-club/index.html",
@@ -118,23 +122,43 @@
     },
     {
       "page": "work/grand-ho-tram/index.html",
-      "title": 62,
-      "description": 167
+      "title": 67,
+      "description": 148
     },
     {
       "page": "work/british-learning-centre/index.html",
-      "title": 55,
-      "description": 144
+      "title": 69,
+      "description": 146
     },
     {
       "page": "work/kong-tattoo-care/index.html",
-      "title": 48,
-      "description": 154
+      "title": 61,
+      "description": 124
     },
     {
       "page": "work/geisha/index.html",
-      "title": 52,
-      "description": 157
+      "title": 66,
+      "description": 155
+    },
+    {
+      "page": "work/replica-landscapes/index.html",
+      "title": 67,
+      "description": 129
+    },
+    {
+      "page": "work/kong-tattoo-care-thailand/index.html",
+      "title": 72,
+      "description": 160
+    },
+    {
+      "page": "work/kong-tattoo-care-uk/index.html",
+      "title": 64,
+      "description": 143
+    },
+    {
+      "page": "work/thebay/index.html",
+      "title": 56,
+      "description": 154
     },
     {
       "page": "hub/brand-strategy-before-channels/index.html",
