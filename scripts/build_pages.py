@@ -45,7 +45,7 @@ def AGENT_TAG(prefix,path):
 
 ANALYTICS='<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script>'
 SUPABASE_CDN='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js'
-NAV=[('services/','Services'),('work/','Our Work'),('hub/','PRIMO HUB'),('marketplace/','Marketplace'),('off-hours-club/','OFF HOURS CLUB'),('technology/','Technology'),('process/','Process'),('about/','About'),('contact/','Contact'),('portal/login/','Portal')]
+NAV=[('services/','Services'),('work/','Our Work'),('hub/','PRIMO HUB'),('marketplace/','Marketplace'),('technology/','Technology'),('process/','Process'),('about/','About'),('contact/','Contact'),('portal/login/','Portal')]
 header=re.search(r'<header\b.*?</header>',home,re.S).group()
 footer=re.search(r'<footer\b.*?</footer>',home,re.S).group()
 member=re.search(r'<dialog class="member-dialog".*?</dialog>',home,re.S).group()
@@ -151,6 +151,9 @@ from commerce_content import register_commerce
 commerce_cart_dialog=register_commerce(globals())
 from off_hours_content import register_off_hours
 register_off_hours(globals())
+# OFF HOURS CLUB is hidden for now: pages stay on disk but are noindex, out of the sitemap and out of the navigation.
+for _p in PAGES:
+ if _p['path'].startswith('off-hours-club'):_p['extra']['private']=True
 
 # Page-specific metadata is written into the HTML rather than injected by JavaScript.
 def metadata(path,title,description,image,extra=None):
