@@ -19,6 +19,7 @@
 .ukp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .oc2{background:#1d1d1e;border-radius:14px;padding:16px 18px;min-width:0}
 .ol{font-size:12px;color:#6b6b6c}.obig{font-size:30px;letter-spacing:-.04em;line-height:1.55;font-variant-numeric:tabular-nums}.uod{font-size:12px;color:#a0a0a0}
+.odemo{display:block;margin-top:6px;font-size:10px;letter-spacing:.04em;color:#8a8a8c}
 .ulow{display:grid;grid-template-columns:1.55fr 1fr;gap:14px;flex:1;min-height:0}
 .ucols{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;min-height:0}
 .uoc{background:#f4f3f006;border:1px solid #f4f3f01a;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
