@@ -400,3 +400,9 @@ html[lang=th] .hero h1,html[lang=vi] .hero h1{font-size:clamp(32px,6.2vw,86px);m
 .wk-logo{width:auto;min-width:56px;max-width:150px;padding:8px 10px}.wk-logo svg,.wk-logo img{display:block;height:100%;width:auto;max-width:130px;object-fit:contain}
 .foot,.foot *{min-width:0}.footlinks,.foot-links{flex-wrap:wrap}
 @media(pointer:coarse){.foot a,.footlinks a{display:inline-block;padding:10px 6px}.langsel,.lang button{min-height:40px}}
+/* === design refresh (preview) === */
+.od-frame{display:none!important}
+.fc-img{animation:none!important}
+.chipl i{animation:none}
+.wk-sec,.sp-tags span,.fc-t small,.foot small,.hero .chipl{font-size:max(12.5px,.78rem)}
+.hero-c{padding-bottom:40px}

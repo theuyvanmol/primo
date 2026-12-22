@@ -12,3 +12,7 @@
 .foot{flex-wrap:wrap}.foot,.foot *{min-width:0}.footlinks{flex-wrap:wrap}
 .page-breadcrumbs{flex-wrap:wrap}.cs-hero,.cs-hero-in{min-width:0}.cs-hero{overflow-x:clip}
 @media(pointer:coarse){.foot a,.footlinks a,.page-breadcrumbs a,.cs-more a{display:inline-block;padding:10px 6px;min-height:40px}}
+/* === design refresh (preview) === */
+.page-card-number,.page-image-caption{font-size:12.5px}
+.page-card p{font-size:15.5px;line-height:1.65}
+.page-card h3{font-size:clamp(20px,1.8vw,24px)}

@@ -79,3 +79,11 @@
 .cs-s img{width:auto;max-width:min(76vw,780px);max-height:520px;object-fit:contain;border-radius:8px}
 @keyframes csFade{from{opacity:0}to{opacity:1}}
 @media(max-width:860px){.cs-hero{grid-template-columns:1fr;padding:120px 5vw 40px}.cs-hero-in,.cs-hero-img{grid-column:1}.cs-hero-img{grid-row:2}.cs-grid,.cs-grid.n4{columns:1}}
+/* === design refresh (preview): same cream/dark rhythm as the homepage, bigger small text === */
+.cs-intro{background:#f6f1e9;color:#1b1917;padding-bottom:clamp(70px,10vw,140px)}
+.cs-intro .cs-lead{color:#1b1917;font-weight:400}
+.cs-intro .cs-copy p{color:#4a443c}
+.cs-facts dt{font-size:12.5px}.cs-kicker{font-size:12.5px}
+.cs-mosaic{background:#11110f;padding-top:clamp(50px,7vw,100px)}
+.cs-did .cs-points.big li{font-size:clamp(17px,1.6vw,21px)}
+.cs-more-s{font-size:13px}
