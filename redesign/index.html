@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>PRIMO — redesign concept (preview only)</title>
+<link rel="stylesheet" href="../assets/inter-display.css"><link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{--ink:#14120f;--paper:#f4efe7;--paper2:#ebe4d8;--mute:#6f675b;--acc:#e0562b;--line:#14120f1f}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:'Inter Display','Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,100% - 48px);margin:auto}
+.k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-weight:400;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:clamp(38px,5.6vw,88px)}h2 em,h1 em{font-style:normal;color:var(--acc)}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,4vw,48px);mix-blend-mode:difference;color:#fff}
+nav b{font-weight:600;letter-spacing:.04em}nav .l{display:flex;gap:28px;font-size:14px}
+nav .cta{border:1px solid #fff;border-radius:99px;padding:8px 18px;font-size:14px}
+@media(max-width:760px){nav .l{display:none}}
+/* hero: layered parallax */
+.hero{position:relative;height:118svh;min-height:760px;overflow:hidden;background:var(--ink);color:#fff}
+.hero .bg{position:absolute;inset:-12% 0 -12% 0;background:url(../assets/work/grand-ho-tram/hero.webp) center/cover;opacity:.55;will-change:transform}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,#14120f66,#14120fcc 80%,var(--paper))}
+.hero .in{position:relative;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(60px,10vh,120px)}
+.hero h1{font-size:clamp(44px,7.6vw,124px);max-width:8.6em}
+.hero p{max-width:520px;margin:28px 0 32px;color:#e9e2d6;font-size:19px}
+.btn{display:inline-block;background:var(--paper);color:var(--ink);border-radius:99px;padding:14px 26px;font-weight:500}
+.btn.o{background:none;color:inherit;border:1px solid currentColor;margin-left:10px}
+.float{position:absolute;z-index:2;border-radius:14px;box-shadow:0 30px 60px -20px #000a;will-change:transform}
+.f1{width:clamp(150px,16vw,250px);right:5vw;top:16svh}.f2{width:clamp(110px,11vw,170px);right:15vw;top:40svh}
+@media(max-width:1100px){.f2{display:none}}@media(max-width:760px){.f1{right:5vw;top:11svh;width:120px}.hero h1{font-size:clamp(40px,11vw,60px)}}
+/* statement */
+.state{padding:clamp(90px,14vw,200px) 0}
+.state p{font-size:clamp(28px,4vw,60px);line-height:1.12;letter-spacing:-.02em;max-width:18em}
+.state p span{color:var(--mute)}
+/* services */
+.svc{padding:clamp(60px,8vw,120px) 0;border-top:1px solid var(--line)}
+.svc-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+.row{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(20px,4vw,60px);align-items:center;padding:34px 0;border-top:1px solid var(--line)}
+.row .n{color:var(--mute);font-size:14px}.row h3{font-size:clamp(28px,3.4vw,52px)}
+.row p{color:var(--mute);max-width:30em;margin-top:10px}
+.row .im{aspect-ratio:2/1;overflow:hidden;border-radius:12px;background:var(--paper2);transition:transform .6s}
+.row .im img{width:100%;height:100%;object-fit:contain}
+.row:hover .im{transform:translateY(-4px)}
+@media(max-width:860px){.row{grid-template-columns:1fr}.row .n{display:none}}
+/* work: sticky stacking cards */
+.work{background:var(--ink);color:#fff;padding:clamp(80px,10vw,150px) 0 60px}
+.work h2{margin-bottom:60px}
+.card{position:sticky;top:70px;margin-bottom:40px;border-radius:22px;overflow:hidden;background:#1c1915;display:grid;grid-template-columns:1fr 1.5fr;min-height:min(560px,72svh);box-shadow:0 -20px 50px -30px #000}
+.card .t{padding:clamp(24px,3.5vw,50px);display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.card h3{font-size:clamp(30px,3.6vw,56px);margin:14px 0}.card p{color:#b9b0a1;max-width:26em}
+.card .more{color:var(--acc)}
+.card .ph{position:relative;overflow:hidden}.card .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+@media(max-width:860px){.card{grid-template-columns:1fr;position:relative;top:0}.card .ph{height:260px;order:-1}}
+/* process */
+.proc{padding:clamp(80px,10vw,150px) 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border-top:1px solid var(--line)}
+.steps div{padding:28px 24px 10px 0}.steps b{display:block;font-weight:400;font-size:clamp(26px,2.6vw,40px);letter-spacing:-.02em}
+.steps span{color:var(--acc);font-size:14px}.steps p{color:var(--mute);margin-top:10px;font-size:16px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+/* studios */
+.stu{background:var(--paper2);padding:clamp(70px,9vw,130px) 0}
+.stu ul{list-style:none;padding:0;margin-top:40px}
+.stu li{display:flex;justify-content:space-between;gap:20px;padding:26px 0;border-top:1px solid var(--line);font-size:clamp(28px,4vw,60px);letter-spacing:-.02em}
+.stu li small{font-size:15px;color:var(--mute);align-self:center;letter-spacing:0;max-width:20em;text-align:right}
+/* cta */
+.end{background:var(--ink);color:#fff;padding:clamp(100px,14vw,200px) 0;text-align:center}
+.end h2{margin-bottom:36px}
+footer{background:var(--ink);color:#9b9284;padding:30px 0 40px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid #ffffff1f;padding-top:24px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.on{opacity:1;transform:none}
+.banner{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;background:#fff;color:#14120f;font-size:12.5px;padding:7px 14px;border-radius:99px;box-shadow:0 8px 30px #0005}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="banner">Concept preview — not live</div>
+<nav><b>PRIMO</b><div class="l"><a href="#svc">Services</a><a href="#work">Work</a><a href="#proc">Process</a><a href="#stu">Studios</a></div><a class="cta" href="../contact/">Let’s talk</a></nav>
+<header class="hero"><div class="bg" data-p="-.25"></div><div class="shade"></div>
+<img class="float f1" data-p=".12" src="../assets/work/paddlepod/hero.webp" alt="PaddlePod booking concept" width="520" height="300">
+<img class="float f2" data-p=".28" src="../assets/work/kong-tattoo-care-uk/balm.webp" alt="KONG Tattoo Care campaign" width="400" height="400">
+<div class="wrap in"><span class="k" style="color:#d8cfbf">Digital agency · UK &amp; Thailand</span>
+<h1>Websites and marketing that <em>work as one.</em></h1>
+<p>Strategy, design, search and ads from one team in Bangkok, Pattaya and Ho Chi Minh City, for brands in the UK and Thailand.</p>
+<div><a class="btn" href="../contact/">Start a project</a><a class="btn o" href="#work">See the work ↓</a></div></div></header>
+
+<section class="state"><div class="wrap"><p class="rv">Most agencies hand you to a different supplier for every step. <span>We keep the brief in one room, so your website, search and ads say the same thing.</span></p></div></section>
+
+<section class="svc" id="svc"><div class="wrap"><div class="svc-h"><h2 class="rv">What we <em>do</em></h2><span class="k">Six services, one team</span></div>
+<div class="row rv"><span class="n">01</span><div><h3>Website design</h3><p>Fast, clear sites that turn visits into enquiries and bookings.</p></div><div class="im"><img src="../assets/svc/primo-website-design-geisha-restaurant-laptop-mockup.webp" alt="Restaurant website on a laptop" loading="lazy"></div></div>
+<div class="row rv"><span class="n">02</span><div><h3>SEO &amp; content</h3><p>Pages written to be found, for the searches your customers make.</p></div><div class="im"><img src="../assets/svc/primo-search-content-strategy-editorial.webp" alt="Search and content strategy" loading="lazy"></div></div>
+<div class="row rv"><span class="n">03</span><div><h3>Social &amp; creative</h3><p>Campaign artwork and stories that look like one brand everywhere.</p></div><div class="im"><img src="../assets/svc/primo-kong-uk-eldon-square-street-campaign.webp" alt="Street campaign photography" loading="lazy"></div></div>
+<div class="row rv"><span class="n">04</span><div><h3>Paid advertising</h3><p>Search and social ads tied to the page people land on.</p></div><div class="im"><img src="../assets/svc/primo-kong-replica-search-advertising-examples.webp" alt="Search advertising examples" loading="lazy"></div></div>
+<div class="row rv"><span class="n">05</span><div><h3>E-commerce</h3><p>Product pages and collections that explain what to buy and when.</p></div><div class="im"><img src="../assets/svc/primo-ecommerce-replica-landscapes-website-mockup.webp" alt="E-commerce website mockup" loading="lazy"></div></div>
+<div class="row rv"><span class="n">06</span><div><h3>AI workflows</h3><p>Human-reviewed enquiry and reporting tools that save the team time.</p></div><div class="im"><img src="../assets/svc/primo-human-reviewed-ai-enquiry-workflow.webp" alt="AI enquiry workflow concept" loading="lazy"></div></div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap"><span class="k" style="color:#9b9284">Selected work</span><h2 class="rv">Real brands. <em>Different worlds.</em></h2>
+<a class="card" href="../work/paddlepod/"><div class="t"><div><span class="k">Swimming, play &amp; café</span><h3>PaddlePod</h3><p>A booking experience concept for lessons, play sessions and tables.</p></div><span class="more">View project →</span></div><div class="ph"><img data-p=".08" src="../assets/work/paddlepod/play.webp" alt="PaddlePod play area" loading="lazy"></div></a>
+<a class="card" href="../work/geisha/"><div class="t"><div><span class="k">Restaurants &amp; hospitality</span><h3>Geisha Asia &amp; Fusion</h3><p>Two venues, two moods, one site that lets guests choose their evening.</p></div><span class="more">View project →</span></div><div class="ph"><img data-p=".08" src="../assets/work/geisha/blossom.webp" alt="Geisha interior" loading="lazy"></div></a>
+<a class="card" href="../work/kong-tattoo-care-uk/"><div class="t"><div><span class="k">Lifestyle &amp; tattoo care</span><h3>KONG Tattoo Care UK</h3><p>A storefront and campaign look built around the stage of healing.</p></div><span class="more">View project →</span></div><div class="ph"><img data-p=".08" src="../assets/work/kong-tattoo-care-uk/balm.webp" alt="KONG balm" loading="lazy"></div></a>
+<a class="card" href="../work/grand-ho-tram/"><div class="t"><div><span class="k">Resort &amp; golf</span><h3>The Grand Ho Tram</h3><p>Destination marketing that connects the resort with the golf experience.</p></div><span class="more">View project →</span></div><div class="ph"><img data-p=".08" src="../assets/work/grand-ho-tram/hero.webp" alt="Grand Ho Tram" loading="lazy"></div></a>
+<a class="btn" style="margin-top:20px" href="../work/">All client work</a></div></section>
+
+<section class="proc" id="proc"><div class="wrap"><span class="k">How we work</span><h2 class="rv">From insight <em>to impact.</em></h2>
+<div class="steps rv"><div><span>01</span><b>Discover</b><p>Goals, audience and what is getting in the way.</p></div><div><span>02</span><b>Strategise</b><p>A plan across site, search and campaigns.</p></div><div><span>03</span><b>Create</b><p>Design, build and content, reviewed with you.</p></div><div><span>04</span><b>Grow</b><p>Measure, improve and scale what works.</p></div></div></div></section>
+
+<section class="stu" id="stu"><div class="wrap"><span class="k">Where we are</span><ul>
+<li class="rv">Bangkok<small>Strategy, brand and client partnerships</small></li><li class="rv">Pattaya<small>Creative production and campaigns</small></li><li class="rv">Ho Chi Minh City<small>Websites, technology and automation</small></li></ul></div></section>
+
+<section class="end"><div class="wrap"><h2 class="rv">Ready to grow <em>without borders?</em></h2><a class="btn" href="../contact/">Tell us about your project</a></div></section>
+<footer><div class="wrap"><span>© 2026 PRIMO Group</span><span>Strategy · Creativity · Technology · UK · Thailand · Vietnam</span></div></footer>
+<script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+if(rm)return;const els=[...document.querySelectorAll('[data-p]')];let t=false;
+const run=()=>{t=false;const vh=innerHeight;els.forEach(e=>{const host=e.parentElement.classList.contains('hero')||e.classList.contains('bg')?document.body:e.parentElement;
+let d;if(host===document.body)d=scrollY;else{const r=host.getBoundingClientRect();d=r.top+r.height/2-vh/2;d=-d}
+e.style.transform='translate3d(0,'+(d*parseFloat(e.dataset.p)).toFixed(1)+'px,0)'})};
+addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(run)}},{passive:true});run()})();
+</script></body></html>
