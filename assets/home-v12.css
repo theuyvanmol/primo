@@ -42,7 +42,8 @@ h1,h2,h3{font-weight:300;letter-spacing:-.045em;line-height:1.02;margin:0}
 /* hero */
 .hero{padding:150px 0 0;text-align:center;overflow:hidden}
 .chipl{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:99px;background:#0b0b0c0d;font-size:13px;color:var(--mute)}.chipl i{width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.hero h1{font-size:clamp(46px,9.6vw,140px);letter-spacing:-.06em;line-height:.98;margin:34px auto 0;max-width:1300px}
+.hero h1{font-size:clamp(40px,7.4vw,108px);letter-spacing:-.06em;line-height:.98;margin:34px auto 0;max-width:min(980px,70vw)}
+html[lang=th] .hero h1,html[lang=vi] .hero h1{font-size:clamp(32px,6.2vw,86px);max-width:min(920px,68vw)}
 .hero .ln{display:block;overflow:hidden;padding:.04em .08em .1em;margin:-.04em 0 -.1em}.hero .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.2s var(--ease)}.hero.in .ln>span{transform:none}.hero.in .l1>span+.swap{transition-delay:.1s}.hero.in .l3>span{transition-delay:.18s}
 .hero .l1 .swap{display:inline-block;transform:translateY(110%);transition:transform 1.2s var(--ease) .1s}.hero.in .l1 .swap{transform:none}
 .swap{position:relative;height:1.04em;overflow:hidden;vertical-align:bottom;transition:width .7s var(--ease);text-align:left;white-space:nowrap}.words{display:flex;flex-direction:column;align-items:flex-start;transition:transform .8s var(--ease)}.words em{display:block;width:max-content;height:1.04em;font-style:normal;font-weight:600;letter-spacing:-.055em}
@@ -352,7 +353,7 @@ h1,h2,h3{font-weight:300;letter-spacing:-.045em;line-height:1.02;margin:0}
 @media(max-width:600px){.hero{padding-top:235px}.chipl{font-size:12px}}
 /* mobile browsers: pin stages to the visible viewport so nothing is cropped under the address bar */
 @supports (height:100svh){.en-stage,.shw-in{height:100svh}.pain-st{height:100svh}}
-@media(max-width:900px){.fc{filter:none!important}.hero-c{filter:none!important}}
+@media(max-width:900px){.fc{filter:none!important}.hero-c{filter:none!important}.hero h1,html[lang=th] .hero h1,html[lang=vi] .hero h1{max-width:100%;font-size:clamp(36px,10vw,68px)}}
 @media(max-width:900px){.enter .gx i{animation:none;background-position:60% 0}.screen:after{display:none}.en-glow{filter:none}.en-shadow{filter:none;opacity:.6}}
 /* crisp end-state: flat copy of the screen takes over when the zoom completes */
 .scr-flat{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(8px*var(--sc,1));text-align:center;color:var(--ink);opacity:var(--fo,0);pointer-events:none;padding-bottom:calc(1px*0)}

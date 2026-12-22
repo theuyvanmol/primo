@@ -1,21 +1,21 @@
 [
   {
     "path": "",
-    "title": "PRIMO Group | Lifestyle & Digital Marketing Agency",
+    "title": "PRIMO | Digital Marketing, Websites & SEO Agency — UK & Thailand",
     "type": "homepage"
   },
   {
     "path": "services/",
     "title": "Digital Marketing, Web Design & SEO Services | PRIMO Group",
-    "description": "Explore PRIMO Group services: digital marketing, website development, SEO, Google and Meta advertising, and AI workflow planning in Thailand and Vietnam.",
+    "description": "Explore PRIMO Group services: digital marketing, website development, SEO, Google and Meta advertising, and AI workflow planning for clients in the UK, Thailand and internationally.",
     "h1": "Connected services. Clearer growth.",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "services/digital-marketing/",
-    "title": "Digital Marketing Agency in Thailand & Vietnam | PRIMO",
-    "description": "Connect brand strategy, social media, content and campaigns with PRIMO Group, a digital marketing agency working across Thailand and Vietnam.",
+    "title": "Digital Marketing Agency for UK & Thailand | PRIMO",
+    "description": "Connect brand strategy, social media, content and campaigns with PRIMO Group, a digital marketing agency working with clients in the UK, Thailand and internationally.",
     "h1": "Digital Marketing",
     "indexable": true,
     "type": "service"
@@ -30,8 +30,8 @@
   },
   {
     "path": "services/seo-content/",
-    "title": "SEO & Content Strategy in Thailand & Vietnam | PRIMO",
-    "description": "Build a clearer search presence with PRIMO SEO and content services: site structure, search intent, useful pages, technical priorities and content planning.",
+    "title": "SEO & Content Strategy for UK & Thailand | PRIMO",
+    "description": "Build a clearer search presence with PRIMO SEO and content services for UK, Thailand and international clients: site structure, search intent, useful pages, technical priorities and content planning.",
     "h1": "SEO & Content",
     "indexable": true,
     "type": "service"
@@ -159,7 +159,7 @@
   {
     "path": "technology/",
     "title": "Marketing Technology & Orbit AI Concept | PRIMO Group",
-    "description": "Explore PRIMO\u2019s approach to marketing technology, analytics and automation, plus the Orbit AI platform concept and its current demo capabilities.",
+    "description": "Explore PRIMO’s approach to marketing technology, analytics and automation, plus the Orbit AI platform concept and its current demo capabilities.",
     "h1": "Technology with a human purpose.",
     "indexable": true,
     "type": "page"
@@ -175,7 +175,7 @@
   {
     "path": "about/",
     "title": "About PRIMO Group: Lifestyle & Digital Marketing Agency",
-    "description": "Meet PRIMO Group, connecting strategy, creativity and technology for lifestyle, hospitality and service brands across Thailand, Vietnam and international projects.",
+    "description": "Meet PRIMO Group, connecting strategy, creativity and technology for lifestyle, hospitality and service brands across the United Kingdom, Thailand, Vietnam and international projects.",
     "h1": "Made for culture. Built for growth.",
     "indexable": true,
     "type": "page"
@@ -184,15 +184,15 @@
     "path": "contact/",
     "title": "Start a Project: Choose Your Services | PRIMO Group",
     "description": "Choose the services you need, answer a few quick questions and get a tailored reply from PRIMO Group. Websites, marketing, SEO, advertising and AI for the UK, Thailand and Vietnam.",
-    "h1": "Let\u2019s make the next move.",
+    "h1": "Let’s make the next move.",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/atelier/",
-    "title": "ATELIER Luxury E-Commerce Template \u2014 \u0e3f1,000 | PRIMO",
+    "title": "ATELIER Luxury E-Commerce Template — ฿1,000 | PRIMO",
     "description": "Discover ATELIER, an emerald and champagne luxury e-commerce HTML template with animated introduction, wishlist, cart and demo checkout. THB 1,000.",
-    "h1": "ATELIER \u2014 Artistic Luxury E-Commerce Website Template",
+    "h1": "ATELIER — Artistic Luxury E-Commerce Website Template",
     "indexable": true,
     "type": "page"
   },
@@ -200,95 +200,95 @@
     "path": "marketplace/inkvoid/",
     "title": "INKVOID | Premium Tattoo Studio Website Template | PRIMO",
     "description": "Discover INKVOID: a cinematic Next.js tattoo studio template with artist profiles, filterable portfolio, fullscreen lightbox and booking enquiry flow.",
-    "h1": "INKVOID \u2014 Premium Artistic Tattoo Studio Website Template",
+    "h1": "INKVOID — Premium Artistic Tattoo Studio Website Template",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/boostmart/",
-    "title": "BoostMart Marketplace Template \u2014 \u0e3f1,000 | PRIMO",
+    "title": "BoostMart Marketplace Template — ฿1,000 | PRIMO",
     "description": "Explore BoostMart: a cream-and-orange HTML marketplace template with business search, filters, favourites and animated cat branding. THB 1,000.",
-    "h1": "BoostMart \u2014 Warm Minimal Marketplace Template",
+    "h1": "BoostMart — Warm Minimal Marketplace Template",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/velora/",
-    "title": "VELORA Agency Website Template \u2014 \u0e3f1,000 | PRIMO",
+    "title": "VELORA Agency Website Template — ฿1,000 | PRIMO",
     "description": "Explore VELORA, a dark luxury Next.js agency template with nine pages, gold interactions and cinematic city imagery. Temporary preview price: THB 1,000.",
-    "h1": "VELORA \u2014 Dark Luxury Agency Website Template",
+    "h1": "VELORA — Dark Luxury Agency Website Template",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/northline/",
-    "title": "NORTHLINE Agency Website Template \u2014 \u0e3f1,000 | PRIMO",
+    "title": "NORTHLINE Agency Website Template — ฿1,000 | PRIMO",
     "description": "Explore NORTHLINE, a cinematic HTML agency template with aurora intro, shooting stars, project dialogs and animated buttons. Preview price: THB 1,000.",
-    "h1": "NORTHLINE \u2014 Premium Creative Agency Website Template",
+    "h1": "NORTHLINE — Premium Creative Agency Website Template",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/auren/",
-    "title": "AUREN Agency Website Template \u2014 \u0e3f1,000 | PRIMO",
+    "title": "AUREN Agency Website Template — ฿1,000 | PRIMO",
     "description": "Explore AUREN, an emerald Next.js agency template with nine pages, magnetic buttons, glass UI and cinematic concept imagery. Temporary preview price: THB 1,000.",
-    "h1": "AUREN \u2014 Emerald Creative Agency Website Template",
+    "h1": "AUREN — Emerald Creative Agency Website Template",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/",
     "title": "Website Templates & UI Starters | PRIMO Marketplace",
-    "description": "Explore PRIMO\u2019s sample marketplace for website templates, dashboard UI starters and brand design kits. Preview designs and try a demo digital-product journey.",
+    "description": "Explore PRIMO’s sample marketplace for website templates, dashboard UI starters and brand design kits. Preview designs and try a demo digital-product journey.",
     "h1": "Creative assets. New possibilities.",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/studio-agency/",
-    "title": "STUDIO \u2014 Agency Website | PRIMO Marketplace",
+    "title": "STUDIO — Agency Website | PRIMO Marketplace",
     "description": "An editorial one-page agency starter with a large typographic hero, service cards, selected work and a contact section.",
-    "h1": "STUDIO \u2014 Agency Website",
+    "h1": "STUDIO — Agency Website",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/stay-hospitality/",
-    "title": "STAY \u2014 Boutique Hotel Website | PRIMO Marketplace",
+    "title": "STAY — Boutique Hotel Website | PRIMO Marketplace",
     "description": "A warm hospitality landing-page starter for stays, experiences and destination storytelling.",
-    "h1": "STAY \u2014 Boutique Hotel Website",
+    "h1": "STAY — Boutique Hotel Website",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/ink-portfolio/",
-    "title": "INK \u2014 Artist Portfolio | PRIMO Marketplace",
+    "title": "INK — Artist Portfolio | PRIMO Marketplace",
     "description": "A dark portfolio starter for independent artists, tattoo studios and creative practitioners.",
-    "h1": "INK \u2014 Artist Portfolio",
+    "h1": "INK — Artist Portfolio",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/orbit-dashboard/",
-    "title": "ORBIT \u2014 Dashboard UI Starter | PRIMO Marketplace",
+    "title": "ORBIT — Dashboard UI Starter | PRIMO Marketplace",
     "description": "A responsive dashboard interface starter with summary cards, a task list and illustrative reporting components.",
-    "h1": "ORBIT \u2014 Dashboard UI Starter",
+    "h1": "ORBIT — Dashboard UI Starter",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/table-restaurant/",
-    "title": "TABLE \u2014 Restaurant Website | PRIMO Marketplace",
+    "title": "TABLE — Restaurant Website | PRIMO Marketplace",
     "description": "A characterful restaurant landing-page starter with a menu preview, occasion-led content and a booking enquiry area.",
-    "h1": "TABLE \u2014 Restaurant Website",
+    "h1": "TABLE — Restaurant Website",
     "indexable": true,
     "type": "page"
   },
   {
     "path": "marketplace/brand-launch-kit/",
-    "title": "LAUNCH \u2014 Brand UI Kit | PRIMO Marketplace",
+    "title": "LAUNCH — Brand UI Kit | PRIMO Marketplace",
     "description": "A small HTML style-guide starter with colour tokens, typography examples, buttons and content components.",
-    "h1": "LAUNCH \u2014 Brand UI Kit",
+    "h1": "LAUNCH — Brand UI Kit",
     "indexable": true,
     "type": "page"
   },
@@ -313,6 +313,22 @@
     "title": "Staff Workspace | PRIMO Group",
     "description": "Private PRIMO staff workspace.",
     "h1": "Staff workspace.",
+    "indexable": false,
+    "type": "page"
+  },
+  {
+    "path": "off-hours-club/",
+    "title": "OFF HOURS CLUB — Your Time. Your Terms. | PRIMO",
+    "description": "Explore OFF HOURS CLUB clothing concepts on an interactive sliding rail. Pick a tee, explore the designs and build a demo bag. Collection preview only.",
+    "h1": "OFF HOURS CLUB",
+    "indexable": false,
+    "type": "page"
+  },
+  {
+    "path": "off-hours-club/shop/",
+    "title": "OFF HOURS CLUB Shop — Browse the Clothing Rail | PRIMO",
+    "description": "Explore OFF HOURS CLUB clothing concepts on an interactive sliding rail. Pick a tee, explore the designs and build a demo bag. Collection preview only.",
+    "h1": "OFF HOURS CLUB",
     "indexable": false,
     "type": "page"
   }

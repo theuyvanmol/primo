@@ -26,9 +26,38 @@ NOTES=[('#b3efbd',-4,'I use 3 different agencies for ads, SEO and the website.')
        ('#ffafa3',-2,'Nobody can tell me what the budget actually did.'),('#ffe299',4,'Every agency needs the same brief again.'),
        ('#b3f4ef',-3,'How do I know the website will convert?'),('#cfd8d3',-8,'Another quotation to wait for…'),('#d3bdff',7,'I hate surprise invoices…')]
 
+IMG_ALT={
+ 'svc/geisha-cocktails.webp':'Geisha cocktail campaign artwork with illustrated portrait and mixed drinks',
+ 'svc/kong-defend.webp':'KONG Tattoo Care Defend suncream and piercing aftercare spray on a windowsill',
+ 'svc/kong-street-team.webp':'KONG Tattoo Care street team holding Scan to Win boards outside Eldon Square',
+ 'svc/kong-scan-to-win.webp':'KONG Tattoo Care promoters with a Scan Here to Win board in a shopping centre',
+ 'svc/geisha-brunch.webp':'Geisha Fusion bottomless brunch poster with drinks and illustrated portrait',
+ 'svc/web-kong.webp':'KONG Tattoo Care UK website homepage on a desktop browser mock-up',
+ 'svc/web-geisha.webp':'Geisha restaurant website homepage with blossom tree and lantern interior',
+ 'svc/replica-living-wall.webp':'Artificial living wall panel with mixed ferns and foliage',
+ 'svc/web-phone.webp':'KONG Tattoo Care product page shown on a mobile phone',
+ 'svc/web-replica.webp':'Replica Landscapes website homepage for artificial trees and living walls',
+ 'svc/seo-kong.webp':'Example search listing for KONG Tattoo Care UK aftercare pages',
+ 'svc/kong-glow-studio.webp':'KONG Glow foam cleanser and tattoo balm in a tattoo studio',
+ 'svc/seo-replica.webp':'Example search listing for Replica Landscapes artificial olive trees and living walls',
+ 'svc/seo-report.webp':'Sample search performance report with placeholder clicks and enquiries',
+ 'svc/seo-geisha.webp':'Example local search listing for Geisha Asia and Fusion in Newcastle',
+ 'svc/ads-kong.webp':'Sponsored social ad for the KONG Defend tattoo aftercare collection',
+ 'svc/kong-renew.webp':'KONG Renew tattoo butter and repair serum on a dark tray',
+ 'svc/ads-geisha.webp':'Mobile story ad for bottomless brunch at Geisha Fusion',
+ 'svc/ads-street.webp':'KONG Tattoo Care promoter holding product samples beside a shopping-centre Christmas tree',
+ 'svc/ads-google.webp':'Example Google search ads for KONG Tattoo Care UK and Replica Landscapes',
+ 'svc/ai-flow.webp':'Example workflow from new enquiry and booking request to a drafted reply',
+ 'svc/geisha-daytime.webp':'Geisha campaign artwork with plated Asian dishes and lanterns',
+ 'svc/ai-chat.webp':'Example website assistant chat answering table and menu questions',
+ 'svc/ai-dash.webp':'Sample weekly marketing summary dashboard with placeholder figures',
+ 'svc/geisha-room.webp':'Geisha restaurant interior with blossom tree, lanterns and dining tables',
+}
+
 def fcard(i,c):
     img,t,role,f=c;x,y,r,dx,dy,rr=POS[i]
-    return ('<span class="fc" style="--x:%d%%;--y:%d%%;--r:%d;--dx:%d;--dy:%d;--rr:%d;--i:%d"><span class="fc-img"><img src="assets/%s" alt="%s — PRIMO team at work" loading="eager" decoding="async"></span><span class="fc-t"><span class="fc-av"><img src="assets/%s" alt="" style="object-position:%s"></span><b>%s</b><small>%s</small></span></span>')%(x,y,r,dx,dy,rr,i,img.replace('-sm',''),esc(t),img,f,esc(t),esc(role))
+    prio=' fetchpriority="high"' if i==0 else ''
+    return ('<span class="fc" style="--x:%d%%;--y:%d%%;--r:%d;--dx:%d;--dy:%d;--rr:%d;--i:%d"><span class="fc-img"><img src="assets/%s" alt="%s — PRIMO team at work" loading="eager" decoding="async"%s></span><span class="fc-t"><span class="fc-av"><img src="assets/%s" alt="" style="object-position:%s" loading="eager" decoding="async"></span><b>%s</b><small>%s</small></span></span>')%(x,y,r,dx,dy,rr,i,img.replace('-sm',''),esc(t),prio,img,f,esc(t),esc(role))
 
 def svc_vis(slug):
     if slug=='digital-marketing':
@@ -63,13 +92,13 @@ def build(NAV,SERVICES,PROJECTS,client_art,SEO,FAVICONS,ANALYTICS,SCRIPT):
     for k,slug in enumerate(ORDER):
         d=SVC[slug]
         side+='<button class="sl" data-i="%d" aria-selected="%s">%s</button>'%(k,'true' if k==0 else 'false',esc(d['name']))
-        grid=''.join('<span class="m m%d"><img src="assets/%s" alt="" loading="lazy" decoding="async"></span>'%(j,g) for j,g in enumerate(d['grid']))
+        grid=''.join('<span class="m m%d"><img src="assets/%s" alt="%s" loading="lazy" decoding="async"></span>'%(j,g,esc(IMG_ALT[g],quote=True)) for j,g in enumerate(d['grid']))
         items=''.join('<div class="si"><span class="si-i">%s</span><span><b>%s</b><small>%s</small></span></div>'%('0%d'%(j+1),esc(a),esc(b)) for j,(a,b) in enumerate(d['items']))
         tags=''.join('<span>%s</span>'%esc(t) for t in d['tags'])
         stats=''.join('<div><b>%s</b><small>%s</small></div>'%(a,b) for a,b in [('Bangkok','Studio'),('Pattaya','Studio'),('Ho Chi Minh','Studio'),('EN · TH · VN','Languages')])
-        panes+=('<div class="sp%s" data-i="%d"><div class="sp-top"><div class="sp-id"><span class="sp-av"><img src="assets/favicon-192.png" alt=""><i></i></span><div><h3>%s</h3><p class="handle">@primo.mc · PRIMO Group</p><p class="desc">%s</p><div class="stats4">%s</div></div></div><div class="sp-cover"><img src="assets/%s" alt="" loading="lazy" decoding="async"><div class="sp-tags">%s</div></div></div>'
+        panes+=('<div class="sp%s" data-i="%d"><div class="sp-top"><div class="sp-id"><span class="sp-av"><img src="assets/favicon-192.png" alt=""><i></i></span><div><h3>%s</h3><p class="handle">@primo.mc · PRIMO Group</p><p class="desc">%s</p><div class="stats4">%s</div></div></div><div class="sp-cover"><img src="assets/%s" alt="%s" loading="lazy" decoding="async"><div class="sp-tags">%s</div></div></div>'
                 '<div class="sp-tabs"><a class="on" href="#selected-work">Work</a><a href="services/%s/">Services</a><a href="#why">Process</a><a href="about/">About</a></div>'
-                '<div class="sp-body"><div class="masonry">%s</div><div class="sp-list"><div class="sp-lh"><span>What you get</span><a href="services/%s/">View all ↗</a></div>%s</div></div></div>')%(' on' if k==0 else '',k,esc(d['name']),esc(d['line']),stats,d['cover'],tags,slug,grid,slug,items)
+                '<div class="sp-body"><div class="masonry">%s</div><div class="sp-list"><div class="sp-lh"><span>What you get</span><a href="services/%s/">View all ↗</a></div>%s</div></div></div>')%(' on' if k==0 else '',k,esc(d['name']),esc(d['line']),stats,d['cover'],esc(IMG_ALT[d['cover']],quote=True),tags,slug,grid,slug,items)
     svcs=''
     for k,slug in enumerate(ORDER):
         d=SVC[slug]

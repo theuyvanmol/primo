@@ -19,7 +19,7 @@ def orbit_ui(interactive=False):
     for lab,val,suf,dl in KPIS:
         pre='$' if suf=='$' else ''
         sfx=suf if suf not in('$','') else ''
-        kp+=('<div class="oc2"><div class="ol">%s</div><div class="obig" data-to="%s" data-pre="%s" data-suf="%s"><span>0</span></div><div class="uod">%s</div></div>'%(esc(lab),val,pre,sfx,esc(dl)))
+        kp+=('<div class="oc2"><div class="ol">%s</div><div class="obig" data-to="%s" data-pre="%s" data-suf="%s"><span>0</span></div><div class="uod">%s</div><span class="odemo">Demo · sample data</span></div>'%(esc(lab),val,pre,sfx,esc(dl)))
     cols=''
     for i,(h,js) in enumerate(COLS):
         items=''
@@ -31,5 +31,5 @@ def orbit_ui(interactive=False):
         '<aside class="us"><div class="ulogo"><img src="assets/favicon-48.png" alt="" width="24" height="24">Orbit</div>'+nav+'<div class="uteam"><span class="uav">PR</span>Your team</div></aside>'
         '<div class="um"><div class="ut"><div><div class="uh">Overview</div><div class="usub">Every campaign, in one place</div></div><div class="urow"><div class="usearch">&#8981; Search campaigns, clients, reports</div><span class="upill">+ New campaign</span></div></div>'
         '<div class="ukp">'+kp+'</div>'
-        '<div class="ulow"><div class="ucols">'+cols+'</div><div class="oc2 uch"><div class="ol">Leads generated · last 12 weeks</div><div class="obig" data-to="312"><span>0</span></div><div class="ubars">'+bars+'</div></div></div></div>'
+        '<div class="ulow"><div class="ucols">'+cols+'</div><div class="oc2 uch"><div class="ol">Leads generated · last 12 weeks</div><div class="obig" data-to="312"><span>0</span></div><span class="odemo">Demo · sample data</span><div class="ubars">'+bars+'</div></div></div></div>'
         '</div></div></div>')
