@@ -101,14 +101,6 @@
     "type": "page"
   },
   {
-    "path": "work/thebay/",
-    "title": "THE BAY: Website, Booking & Voucher System | PRIMO Group",
-    "description": "PRIMO redesigned the THE BAY website and built a booking flow, gift voucher experience and customer portal for a family swimming, learning and cafe venue.",
-    "h1": "THE BAY",
-    "indexable": true,
-    "type": "page"
-  },
-  {
     "path": "work/british-learning-centre/",
     "title": "British Learning Centre: Education Marketing & Websites | PRIMO Group",
     "description": "PRIMO supports British Learning Centre with parent-focused content, programme pages and advertising, including booklets and winter camp promotion.",
@@ -330,6 +322,46 @@
     "description": "Explore OFF HOURS CLUB clothing concepts on an interactive sliding rail. Pick a tee, explore the designs and build a demo bag. Collection preview only.",
     "h1": "OFF HOURS CLUB",
     "indexable": false,
+    "type": "page"
+  },
+  {
+    "path": "work/paddlepod/",
+    "title": "PaddlePod: Booking Experience Design | PRIMO Group",
+    "description": "PRIMO is designing a digital booking and operational experience for PaddlePod, a swimming, play and café brand in North East England, shaped around busy families and the team behind the scenes.",
+    "h1": "PaddlePod",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/icamp-thailand/",
+    "title": "iCamp Thailand: Campaign Strategy & Creative Content | PRIMO Group",
+    "description": "Campaign strategy and creative content concepts for iCamp Thailand, translating the camp experience into stories about adventure, friendship, play and connection.",
+    "h1": "iCamp Thailand",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/lakeside-property-pattaya/",
+    "title": "Lakeside Property Pattaya: Photo-led Property Marketing | PRIMO Group",
+    "description": "Photo-led marketing concepts for Lakeside Property Pattaya, showing how pool villa photography can work across social posts and a listing portfolio.",
+    "h1": "Lakeside Property Pattaya",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/nathalie-winters/",
+    "title": "Nathalie Winters: Brand & Print Design Concepts | PRIMO Group",
+    "description": "Brand, print and social content concepts for Nathalie Winters, a psychotherapy practice, with calm layouts for brochures, service menus and reflection posts.",
+    "h1": "Nathalie Winters",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/incruises-independent-partner/",
+    "title": "inCruises Independent Partner: Travel Content Concepts | PRIMO Group",
+    "description": "Travel content concepts for an independent cruise partner, covering editorial campaign imagery, short video stories and travel guide layouts.",
+    "h1": "inCruises Independent Partner",
+    "indexable": true,
     "type": "page"
   }
 ]

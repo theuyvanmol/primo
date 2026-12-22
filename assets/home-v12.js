@@ -125,5 +125,3 @@ addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;mx=e.client
 /* pause off-screen animation loops */
 (()=>{if(!('IntersectionObserver'in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('pz',!e.isIntersecting)),{rootMargin:'120px 0px'});document.querySelectorAll('main > section,main section.band,.foot').forEach(s=>{if(s.id!=='enter')io.observe(s)})})();
 
-/* Service imagery is shown whole on a soft blurred backdrop of itself (never cropped) */
-(function(){try{document.querySelectorAll('.sp-cover,.m').forEach(function(b){var i=b.querySelector('img');if(i){b.style.setProperty('--bg',"url('"+i.src+"')");}});}catch(e){}})();
