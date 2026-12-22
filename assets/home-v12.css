@@ -394,3 +394,4 @@ html[lang=th] .hero h1,html[lang=vi] .hero h1{font-size:clamp(32px,6.2vw,86px);m
 .sp-tags{position:static!important;left:auto;bottom:auto}
 .m{background:#ece9e2}
 .m img{object-fit:contain;transform:none!important}
+@media(max-width:760px){.masonry{grid-auto-rows:auto!important;align-items:start}.m,.m1,.m2,.m3{grid-row:auto!important;background:none}.m img{width:100%;height:auto!important;aspect-ratio:auto;border-radius:12px}}
