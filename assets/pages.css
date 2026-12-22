@@ -8,3 +8,7 @@
 .page-contact-form button[disabled]{opacity:.6;cursor:wait}
 .page-card-thumb{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:8px;margin:18px 0 6px;background:radial-gradient(ellipse at 50% 40%,#2a241d,#14120f);padding:10px}
 .page-client-text{display:block;font-size:22px;font-weight:600;margin:22px 0}
+/* layout fixes: footer wrap, tap targets, breadcrumbs, Our Work hero without text over the photo */
+.foot{flex-wrap:wrap}.foot,.foot *{min-width:0}.footlinks{flex-wrap:wrap}
+.page-breadcrumbs{flex-wrap:wrap}.cs-hero,.cs-hero-in{min-width:0}.cs-hero{overflow-x:clip}
+@media(pointer:coarse){.foot a,.footlinks a,.page-breadcrumbs a,.cs-more a{display:inline-block;padding:10px 6px;min-height:40px}}

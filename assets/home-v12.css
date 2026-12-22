@@ -395,3 +395,8 @@ html[lang=th] .hero h1,html[lang=vi] .hero h1{font-size:clamp(32px,6.2vw,86px);m
 .m{background:#ece9e2}
 .m img{object-fit:contain;transform:none!important}
 @media(max-width:760px){.masonry{grid-auto-rows:auto!important;align-items:start}.m,.m1,.m2,.m3{grid-row:auto!important;background:none}.m img{width:100%;height:auto!important;aspect-ratio:auto;border-radius:12px}}
+/* layout fixes: hero cards, footer wrap, client logos, tap targets */
+@media(max-width:900px){.fc{left:min(var(--x),calc(100% - 108px))}.fc-t{display:none}.fc-img{aspect-ratio:4/5}.foot-top{flex-direction:column}}
+.wk-logo{width:auto;min-width:56px;max-width:150px;padding:8px 10px}.wk-logo svg,.wk-logo img{display:block;height:100%;width:auto;max-width:130px;object-fit:contain}
+.foot,.foot *{min-width:0}.footlinks,.foot-links{flex-wrap:wrap}
+@media(pointer:coarse){.foot a,.footlinks a{display:inline-block;padding:10px 6px}.langsel,.lang button{min-height:40px}}
