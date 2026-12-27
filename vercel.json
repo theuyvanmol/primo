@@ -3,6 +3,14 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/uk-support",
+      "destination": "/support-request/"
+    },
+    {
+      "source": "/uk-support/",
+      "destination": "/support-request/"
+    },
+    {
       "source": "/kongdashboard",
       "destination": "https://kongdashboard.vercel.app/"
     },

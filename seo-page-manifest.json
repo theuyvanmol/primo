@@ -54,9 +54,25 @@
   },
   {
     "path": "work/",
-    "title": "Our Work: Websites & Marketing Case Studies | PRIMO",
-    "description": "Case studies from PRIMO Group: ecommerce, restaurant and education websites and marketing for KONG Tattoo Care UK and Thailand, Replica Landscapes, Geisha and more.",
+    "title": "Our Work: Websites & Marketing Case Studies, UK & Thailand | PRIMO",
+    "description": "Case studies from PRIMO Group, including flagship UK, Thailand and Vietnam work plus the Blue Shark UK studio portfolio of websites, ecommerce and branding.",
     "h1": "Different worlds. One creative approach.",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/paddlepod/",
+    "title": "PaddlePod: Booking Experience Design | PRIMO Group",
+    "description": "PRIMO is designing a digital booking and operational experience for PaddlePod, a swimming, play and café brand in North East England, shaped around busy families and the team behind the scenes.",
+    "h1": "PaddlePod",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/icamp-thailand/",
+    "title": "iCamp Thailand: Campaign Strategy & Content | PRIMO",
+    "description": "Campaign strategy and creative content concepts for iCamp Thailand, translating the camp experience into stories about adventure, friendship, play and connection.",
+    "h1": "iCamp Thailand",
     "indexable": true,
     "type": "page"
   },
@@ -117,6 +133,798 @@
     "type": "page"
   },
   {
+    "path": "work/lakeside-property-pattaya/",
+    "title": "Lakeside Property Pattaya: Property Marketing | PRIMO",
+    "description": "Photo-led marketing concepts for Lakeside Property Pattaya, showing how pool villa photography can work across social posts and a listing portfolio.",
+    "h1": "Lakeside Property Pattaya",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/nathalie-winters/",
+    "title": "Nathalie Winters: Brand & Print Concepts | PRIMO",
+    "description": "Brand, print and social content concepts for Nathalie Winters, a psychotherapy practice, with calm layouts for brochures, service menus and reflection posts.",
+    "h1": "Nathalie Winters",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/incruises-independent-partner/",
+    "title": "inCruises Partner: Travel Content Concepts | PRIMO",
+    "description": "Travel content concepts for an independent cruise partner, covering editorial campaign imagery, short video stories and travel guide layouts.",
+    "h1": "inCruises Independent Partner",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/ibbitsons/",
+    "title": "Ibbitson’s: Ecommerce website | PRIMO",
+    "description": "Ibbitson’s specialise in premium meat products with two factories supplying their 14 stores as well as supermarkets, hospitals and schools.",
+    "h1": "Ibbitson’s",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/natural-history-society-of-northumbria/",
+    "title": "Natural History Society of Northumbria: Website project | PRIMO",
+    "description": "The Natural History Society of Northumbria manages Gosforth Park Nature Reserve in Newcastle upon Tyne.",
+    "h1": "Natural History Society of Northumbria",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/swayes/",
+    "title": "Swayes: Website project | PRIMO",
+    "description": "Swayes Estates is a real estate agency renowned for its professional property and lettings management services.",
+    "h1": "Swayes",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/goldstar/",
+    "title": "Goldstar: Ecommerce website | PRIMO",
+    "description": "Goldstar Supplements is a leading bodybuilding and health supplement store in the North East.",
+    "h1": "Goldstar",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/the-fat-butcher/",
+    "title": "The Fat Butcher: Website project | PRIMO",
+    "description": "The Fat Butcher supplies fresh and frozen meat wholesale to the restaurant trade with a chain of shops also open to the public.",
+    "h1": "The Fat Butcher",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/sambuca/",
+    "title": "Sambuca: Website project | PRIMO",
+    "description": "Sambuca’s is a chain of 18 restaurants serving classic Italian dishes at affordable prices across UK.",
+    "h1": "Sambuca",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/glenearn-flooring/",
+    "title": "Glenearn Flooring: Website project | PRIMO",
+    "description": "Glenearn Flooring is one of the largent independent flooring stores in East Scotland.",
+    "h1": "Glenearn Flooring",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/thurston-day/",
+    "title": "Thurston Day: Website project | PRIMO",
+    "description": "Thurston Day provide professional voiceover services for businesses around the world.",
+    "h1": "Thurston Day",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/little-learners/",
+    "title": "Little Learners: Ecommerce website | PRIMO",
+    "description": "Little Learners offer ‘Mark Making’ and ‘Physical Development’ classes for 0 to 60 months children.",
+    "h1": "Little Learners",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/photo-booth-props/",
+    "title": "Photo Booth Props: Ecommerce website | PRIMO",
+    "description": "Photo Booth Props is a new start up business selling a specific set of products online.",
+    "h1": "Photo Booth Props",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/protein-supermarket/",
+    "title": "Protein Supermarket: Ecommerce website | PRIMO",
+    "description": "Protein Supermarket aims to make your purchasing of protein, and other nutrition, simple and easy!",
+    "h1": "Protein Supermarket",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/the-model-group/",
+    "title": "The Model Group: Website project | PRIMO",
+    "description": "The Model Group make high quality models for educational, architectural, and planning industries.",
+    "h1": "The Model Group",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/uk-commercial-supplies/",
+    "title": "UK Commercial Supplies: Ecommerce website | PRIMO",
+    "description": "UK Commercial Supplies offer a wide variety of cost effective stationery, janitorial supplies, PPE, Cleaning Supplies all of which are only the highest…",
+    "h1": "UK Commercial Supplies",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/best-british-ice-hockey-camps/",
+    "title": "Best of British Ice Hockey Camps: Website project | PRIMO",
+    "description": "Best of British Ice Hockey Camps has grown to become one of Europe’s Premier Ice Hockey Camps with events taking place at venues throughout the UK including…",
+    "h1": "Best of British Ice Hockey Camps",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/carryway/",
+    "title": "Carryway: Website project | PRIMO",
+    "description": "Carryway is the UK’s approved dealer for Club Car, a leading manufacturer of golf and utility vehicles.",
+    "h1": "Carryway",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mts-plant/",
+    "title": "Mts Plant: Website project | PRIMO",
+    "description": "MTS Plant is a plant machinery business based in West Yorkshire, England with coverage throughout the UK from multiple locations.",
+    "h1": "Mts Plant",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/your-locker/",
+    "title": "Your Locker (your locker): Ecommerce website | PRIMO",
+    "description": "Your Locker is the number one website for decorated clothing in the UK, offering more than just clothing they can cater for individuals requests to have…",
+    "h1": "Your Locker (your locker)",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/sodablast/",
+    "title": "Sodablast: Website project | PRIMO",
+    "description": "Sodablast UK Limited was established in March 2017 and has specialised in the Masonry Conservation Industry for nearly 30 years working on some of the most…",
+    "h1": "Sodablast",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/sweet-dreams/",
+    "title": "Sweet Dreams: Website project | PRIMO",
+    "description": "Sweetdreams Ltd is a leading UK confectionery manufacturer and panning and coatings specialist.",
+    "h1": "Sweet Dreams",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/nest/",
+    "title": "Nest: Website project | PRIMO",
+    "description": "Property by NEST is a lettings agency that aims to reinvent renting property in Newcastle.",
+    "h1": "Nest",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/northumbria-cars/",
+    "title": "Northumbria Cars: Website project | PRIMO",
+    "description": "Northumbria Cars are experts in car finance with over 20 years experience.",
+    "h1": "Northumbria Cars",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/patient-latest/",
+    "title": "Patient Latest: Website project | PRIMO",
+    "description": "Patient Latest provides a FREE service allowing layers of users to provide their latest information, about the patients situation.",
+    "h1": "Patient Latest",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/wedding-wardrobe/",
+    "title": "Wedding Wardrobe: Website project | PRIMO",
+    "description": "The Wedding Wardrobe is a luxury bridal boutique based in the North East.",
+    "h1": "Wedding Wardrobe",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mts/",
+    "title": "MTS: Website project | PRIMO",
+    "description": "MTS Golf & Utility Vehicles is UK’s approved dealer for Club Car, a leading manufacturer of golf and utility vehicles.",
+    "h1": "MTS",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/deep-blue/",
+    "title": "Deep Blue: Ecommerce website | PRIMO",
+    "description": "Deep Blue Dive specialise in scuba diving gear and apparel at their store in Whitley Bar store.",
+    "h1": "Deep Blue",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/health-addiction/",
+    "title": "Health Addiction: Website project | PRIMO",
+    "description": "Health Addiction PT offer massage services either in the comfort of your own home or at your gym.",
+    "h1": "Health Addiction",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/lmr/",
+    "title": "LMR: Website project | PRIMO",
+    "description": "LMR Recruitment are a recruitment agency that deliver bespoke solutions by working closely with their clients.",
+    "h1": "LMR",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/a1/",
+    "title": "A1: Website project | PRIMO",
+    "description": "A1 Motorcycle Training is an established training school in North East helping people learn to ride motorcycles safely and pass their license test…",
+    "h1": "A1",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/zoomo/",
+    "title": "Zoomo: Website project | PRIMO",
+    "description": "Zoomo Car Credit aims to make car financing easy with a vast network of approved lenders.",
+    "h1": "Zoomo",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/subgo/",
+    "title": "Subgo: Website project | PRIMO",
+    "description": "Sub Go takes care of CIS and employment compliance so their clients can focus on the core aspects of their business.",
+    "h1": "Subgo",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/my-house/",
+    "title": "My House: Website project | PRIMO",
+    "description": "My House aim is to look after clients properties like they are their own developing relationships and customer services.",
+    "h1": "My House",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/latitude/",
+    "title": "Latitude: Ecommerce website | PRIMO",
+    "description": "Latitude Bathrooms sell a premium range of over 2000 products at discounted prices.",
+    "h1": "Latitude",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/property-rung/",
+    "title": "Property Rung: Website project | PRIMO",
+    "description": "Property Rung are an independent estate agency based in Ponteland, Northumberland.",
+    "h1": "Property Rung",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/tender-experts/",
+    "title": "Tender Experts: Website project | PRIMO",
+    "description": "Tender Experts write winning tenders across a range of industries and sectors.",
+    "h1": "Tender Experts",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/claire-collinson/",
+    "title": "Claire Collinson: Website project | PRIMO",
+    "description": "Claire Collinson Legal is a solicitors practice specialising in claims and complaints about insurance, financial products and professional negligence.",
+    "h1": "Claire Collinson",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/cclocksmiths/",
+    "title": "CCLocksmiths: Website project | PRIMO",
+    "description": "CC Locksmiths is an independent automotive access specialist based in Cramlington, Northumberland.",
+    "h1": "CCLocksmiths",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/northumbria-vehicle-co/",
+    "title": "Northumbria Vehicle Co: Website project | PRIMO",
+    "description": "Northumbria Vehicles Co.",
+    "h1": "Northumbria Vehicle Co",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/henson-motor-group/",
+    "title": "Henson Motor Group: Website project | PRIMO",
+    "description": "Henson Motor Group is one of the leading car supermarkets in the UK with years of experience.",
+    "h1": "Henson Motor Group",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/lets-live-here/",
+    "title": "Lets Live Here: Website project | PRIMO",
+    "description": "Lets Live Here is a real estate agency based in Newcastle upon Tyne.",
+    "h1": "Lets Live Here",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/gosforth-physio/",
+    "title": "Gosforth Physio: Website & marketing | PRIMO",
+    "description": "Gosforth Physio and Wellness offer a vast range of services including, physiotherapy, podiatry & chiropody, pilates, acupuncture, psychology, sports injury…",
+    "h1": "Gosforth Physio",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/recliner-direct/",
+    "title": "Recliner Direct: Ecommerce website | PRIMO",
+    "description": "Recliner Direct are a friendly, family run business selling rise and recliner chairs & beds products online across the whole of the UK.",
+    "h1": "Recliner Direct",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/car-credit-365/",
+    "title": "Car Credit 365: Visual portfolio | PRIMO",
+    "description": "A visual portfolio profile for Car Credit 365, showing the website and brand imagery published for this UK project.",
+    "h1": "Car Credit 365",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/raby-hunt/",
+    "title": "Raby Hunt: Website project | PRIMO",
+    "description": "Set in the heart of the rural hamlet of Summerhouse, near Darlington, in beautiful County Durham, The Raby Hunt is North East England’s first and only two…",
+    "h1": "Raby Hunt",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/wingrove-motors/",
+    "title": "Wingrove Motors: Website project | PRIMO",
+    "description": "Wingrove Motor Company Limited has been serving the needs of North East motorists since 1925.",
+    "h1": "Wingrove Motors",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/cdm/",
+    "title": "CDM: Website project | PRIMO",
+    "description": "CDM Recruitment is an established recruitment agency specialising in supplying construction related staff.",
+    "h1": "CDM",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/aerial-adventures/",
+    "title": "Aerial Adventures: Ecommerce website | PRIMO",
+    "description": "Aerial Adventures is an indoor adventure games centre that aims to make shopping at the mall fun for the entire family.",
+    "h1": "Aerial Adventures",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/century/",
+    "title": "Century: Visual portfolio | PRIMO",
+    "description": "Performance fishing rods",
+    "h1": "Century",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/links/",
+    "title": "Links: Visual portfolio | PRIMO",
+    "description": "Art Gallery & Cafe",
+    "h1": "Links",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/bloom/",
+    "title": "Bloom: Website project | PRIMO",
+    "description": "Bloom, providers of professional procurement services, commissioned Blue Shark to design an engaging website that marks the beginning of a new and exciting…",
+    "h1": "Bloom",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/katherines-florists/",
+    "title": "Katherine’s Florists: Ecommerce website | PRIMO",
+    "description": "Katherine’s Florists are renowned for unrivalled quality, service and value they offer stunning bouquets and stylish arrangements for every occasion.",
+    "h1": "Katherine’s Florists",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/pipeline-innovations/",
+    "title": "Pipeline Innovations: Website project | PRIMO",
+    "description": "Pipeline Innovations work with a wide range of international pipeline operators and pipeline integrity service providers.",
+    "h1": "Pipeline Innovations",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/gcd/",
+    "title": "GCD: Visual portfolio | PRIMO",
+    "description": "Global contracting direct",
+    "h1": "GCD",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/tyneside-autoparc/",
+    "title": "Tyneside Autoparc: Website project | PRIMO",
+    "description": "Tyneside Autoparc was established in 2004 and includes the North East’s BIGGEST used car forecourt.",
+    "h1": "Tyneside Autoparc",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/brunton-house/",
+    "title": "Brunton House: Visual portfolio | PRIMO",
+    "description": "Cottages on the Northumberland coast",
+    "h1": "Brunton House",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/northumberland-goldsmiths/",
+    "title": "Northumberland Goldsmiths: Visual portfolio | PRIMO",
+    "description": "A visual portfolio profile for Northumberland Goldsmiths, showing the website and brand imagery published for this UK project.",
+    "h1": "Northumberland Goldsmiths",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/leftit/",
+    "title": "LEFTIT: Ecommerce website | PRIMO",
+    "description": "LEFTIT was created out of a need to supply the demand for locations where you can leave your bag.",
+    "h1": "LEFTIT",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/your-locker-2/",
+    "title": "Your Locker — Team and Workwear: Ecommerce website | PRIMO",
+    "description": "Your Locker is online ecommerce store based in Newcastle upon Tyne.",
+    "h1": "Your Locker — Team and Workwear",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mts-plant-2/",
+    "title": "MTS Plant (2): Ecommerce website | PRIMO",
+    "description": "MTS Plant is a plant machinery business based in West Yorkshire, England with coverage throughout the UK from multiple locations.",
+    "h1": "MTS Plant (2)",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mcgrady-clarke/",
+    "title": "McGrady Clarke: Visual portfolio | PRIMO",
+    "description": "A visual portfolio profile for McGrady Clarke, showing the website and brand imagery published for this UK project.",
+    "h1": "McGrady Clarke",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/ec-business-solutions/",
+    "title": "EC Business Solutions: Website project | PRIMO",
+    "description": "EC Business Solutions specialise in working with customers to help them significantly reduce their business utility costs.",
+    "h1": "EC Business Solutions",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/the-bulldog-group/",
+    "title": "The Bulldog Group: Website project | PRIMO",
+    "description": "The Bulldog Group are a premium E-commerce and Event Retail business specializing in delivering bespoke retail solutions.",
+    "h1": "The Bulldog Group",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/beacon-hill/",
+    "title": "Beacon Hill: Website project | PRIMO",
+    "description": "Beacon Hill Farm are a luxury self-catering holiday destination.",
+    "h1": "Beacon Hill",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/emy-plant-hire/",
+    "title": "EMY Plant Hire: Ecommerce website | PRIMO",
+    "description": "EMY Plant Hire is a family run and operated business with over 25 years of experience within the sales and hire industries.",
+    "h1": "EMY Plant Hire",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mura/",
+    "title": "Mura: Visual portfolio | PRIMO",
+    "description": "Unlocking the value in plastic",
+    "h1": "Mura",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/advent-advocacy/",
+    "title": "Advent Advocacy: Website & marketing | PRIMO",
+    "description": "Advent Advocacy has been providing a quality assured nationwide advocacy service since 2007.",
+    "h1": "Advent Advocacy",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/sundara/",
+    "title": "Sundara: Ecommerce website | PRIMO",
+    "description": "Sundara Pharmaceuticals are committed to the development of effective medicinal treatments in therapeutic areas where there is unmet clinical need.",
+    "h1": "Sundara",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/northumbria-health/",
+    "title": "Northumbria Health: Ecommerce website | PRIMO",
+    "description": "Northumbria Health is a division of Northumbria Pharma Limited.",
+    "h1": "Northumbria Health",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/hertfordshire-innovation-quarter/",
+    "title": "Hertfordshire Innovation Quarter: Website project | PRIMO",
+    "description": "Hertfordshire IQ is the destination for future-facing businesses in the Golden Research Triangle between Oxford, Cambridge and London.",
+    "h1": "Hertfordshire Innovation Quarter",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/cbfm/",
+    "title": "CBFM: Website project | PRIMO",
+    "description": "CBFM has been providing quality service in all areas of Plumbing, Air Conditioning, Boiler Service, Electrical Service and Renewable / Heat Pumps since 1996.",
+    "h1": "CBFM",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/lab/",
+    "title": "LAB: Website project | PRIMO",
+    "description": "LAB is a Gym & Nutrition Facility offering a complete range of effective equipment from different manufactures around the world, combined with a positive…",
+    "h1": "LAB",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/seo-digital-marketing-social-media-ppc-designs/",
+    "title": "Digital Marketing & PPC Designs: Website & marketing | PRIMO",
+    "description": "Blueshark has been providing high quality graphical designs for all forms of digital marketing adverts, including: Social Media PPC, Google AdWords display…",
+    "h1": "Digital Marketing & PPC Designs",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/burnfoot/",
+    "title": "Burnfoot: Website project | PRIMO",
+    "description": "Burnfoot Holiday Cottage is a small family-owned business, and they pride themselves on paying attention to the important details to make sure your stay is…",
+    "h1": "Burnfoot",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/eastern-seals/",
+    "title": "Eastern Seals: Website project | PRIMO",
+    "description": "Eastern Seals supply countless industries around the world from Automotive and Aerospace to Oil and Gas.",
+    "h1": "Eastern Seals",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/easiaccess/",
+    "title": "Easiaccess: Website project | PRIMO",
+    "description": "Easiaccess are a leading UK modular ramp and step manufacturer, supplier, and fitter.",
+    "h1": "Easiaccess",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/the-bake-one-club/",
+    "title": "The Bake One Club: Ecommerce website | PRIMO",
+    "description": "The Bake One Club will give you the greatest taste of Lebanese food in Newcastle!, They asked us for modern and future proof bespoke website re-design.",
+    "h1": "The Bake One Club",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/bowson-property-2/",
+    "title": "Bowson Property: Website project | PRIMO",
+    "description": "Bowson is a sales and letting agency based in Newcastle upon Tyne.",
+    "h1": "Bowson Property",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/mini-bee-photography/",
+    "title": "Mini Bee Photography: Website project | PRIMO",
+    "description": "Mini Bee Photography is a leading photography studio based in Burnopfield, Newcastle upon Tyne and County Durham.",
+    "h1": "Mini Bee Photography",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/ljm-fire-2/",
+    "title": "LJM Fire: Website & marketing | PRIMO",
+    "description": "LJM Fire are fire protection specialists, providing everything from fire extinguishers to fire curtains and dampers.",
+    "h1": "LJM Fire",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/berkeley/",
+    "title": "Berkeley: Website & marketing | PRIMO",
+    "description": "The Berkeley Foundation is the independent charitable foundation set up by the Berkeley Group.",
+    "h1": "Berkeley",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/vdubline/",
+    "title": "Vdubline: Website project | PRIMO",
+    "description": "Vdubline is a Volkswagen holiday camper-van rental service based in Cheshire.",
+    "h1": "Vdubline",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/walter-dix-co-ltd/",
+    "title": "Walter Dix & Co Ltd: Website & marketing | PRIMO",
+    "description": "Based on Tyneside, Walter Dix & Co.",
+    "h1": "Walter Dix & Co Ltd",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/instinctive-flooring/",
+    "title": "Instinctive Flooring: Website project | PRIMO",
+    "description": "Instinctive Flooring is a family-run business in Whitley Bay with over 50 years of experience in residential and commercial flooring.",
+    "h1": "Instinctive Flooring",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/carryway-micro-electric-vehicles/",
+    "title": "Carryway Micro Electric Vehicles: Website & marketing | PRIMO",
+    "description": "Blueshark were approached by Carryway in 2023.",
+    "h1": "Carryway Micro Electric Vehicles",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/carryway-events/",
+    "title": "Carryway Events: Website & marketing | PRIMO",
+    "description": "Blueshark were approached by Carryway in 2023.",
+    "h1": "Carryway Events",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/carryway-golf-turf-vehicles/",
+    "title": "Carryway Golf & Turf Vehicles: Website & marketing | PRIMO",
+    "description": "Blueshark were approached by Carryway in 2023.",
+    "h1": "Carryway Golf & Turf Vehicles",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/advanced-electrical-training/",
+    "title": "Advanced Electrical Training: Visual portfolio | PRIMO",
+    "description": "A visual portfolio profile for Advanced Electrical Training, showing the website and brand imagery published for this UK project.",
+    "h1": "Advanced Electrical Training",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/north-tyneside-learning-trust/",
+    "title": "North Tyneside Learning Trust: Website project | PRIMO",
+    "description": "North Tyneside Learning Trust is a collaboration of schools working alongside employers, universities and colleges to improve education and life chances for…",
+    "h1": "North Tyneside Learning Trust",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/kilbirnie-hotel-newquay/",
+    "title": "Kilbirnie Hotel, Newquay: Website project | PRIMO",
+    "description": "The Kilbirnie Hotel in Newquay offers 66 bedrooms alongside indoor and outdoor swimming pools, dining and a location within easy reach of the town's famous…",
+    "h1": "Kilbirnie Hotel, Newquay",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/borrowdale-gates-hotel/",
+    "title": "Borrowdale Gates Hotel: Website project | PRIMO",
+    "description": "Borrowdale Gates is a beautiful country house hotel occupying three acres of wooded grounds at the head of Derwentwater in the heart of the Lake District.",
+    "h1": "Borrowdale Gates Hotel",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/budget-blinds-north-east/",
+    "title": "Budget Blinds North East: Ecommerce website | PRIMO",
+    "description": "Budget Blinds North East required a new website and refreshed digital presence to showcase its extensive range of made-to-measure blinds and generate…",
+    "h1": "Budget Blinds North East",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/victorias-shutters/",
+    "title": "Victoria’s Shutters: Website & marketing | PRIMO",
+    "description": "Victoria's Shutters is an established family-run business supplying and installing bespoke made-to-measure window shutters throughout the North East.",
+    "h1": "Victoria’s Shutters",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/megs-lake-sauna-wild-swimming/",
+    "title": "Meg’s Lake, Sauna & Wild Swimming: Website & marketing | PRIMO",
+    "description": "Meg's Lake, Sauna & Wild Swimming required a distinctive new website to launch and promote its outdoor wellness experience, bringing together lake swimming…",
+    "h1": "Meg’s Lake, Sauna & Wild Swimming",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/beacon-hill-spa/",
+    "title": "Beacon Hill Spa: Website & marketing | PRIMO",
+    "description": "Set within 360 acres of Northumberland countryside, Beacon Hill Spa offers spa days, individual beauty treatments, gym membership and gift experiences…",
+    "h1": "Beacon Hill Spa",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/marley-homes/",
+    "title": "Marley Homes: Website project | PRIMO",
+    "description": "Marley Homes required a completely new digital presence to introduce its brand and showcase a growing portfolio of high-quality residential developments…",
+    "h1": "Marley Homes",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/uk-commercial-group/",
+    "title": "UK Commercial Group: Website & marketing | PRIMO",
+    "description": "UK Commercial Group has grown into a major national facilities management business providing specialist maintenance, commercial cleaning, training and…",
+    "h1": "UK Commercial Group",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "work/jesmond-dene-house/",
+    "title": "Jesmond Dene House: Website & marketing | PRIMO",
+    "description": "Jesmond Dene House is one of Newcastle's most distinctive independent hotels – a Grade II-listed Arts and Crafts property situated alongside the wooded…",
+    "h1": "Jesmond Dene House",
+    "indexable": true,
+    "type": "page"
+  },
+  {
     "path": "hub/",
     "title": "PRIMO Hub: Marketing Strategy, Websites & Insights",
     "description": "Read practical PRIMO Hub guides on brand strategy, website enquiry journeys and marketing reporting for lifestyle, hospitality and service businesses.",
@@ -169,6 +977,14 @@
     "title": "About PRIMO Group: Lifestyle & Digital Marketing Agency",
     "description": "Meet PRIMO Group, connecting strategy, creativity and technology for lifestyle, hospitality and service brands across the United Kingdom, Thailand, Vietnam and international projects.",
     "h1": "Made for culture. Built for growth.",
+    "indexable": true,
+    "type": "page"
+  },
+  {
+    "path": "support-request/",
+    "title": "UK Client Support Request | PRIMO",
+    "description": "Submit a UK support request for website, hosting, domain or email help. Blue Shark UK clients can use this familiar form on PRIMO, with a 48-hour target response excluding weekends and UK bank holidays.",
+    "h1": "UK Client Support Request",
     "indexable": true,
     "type": "page"
   },
@@ -322,46 +1138,6 @@
     "description": "Explore OFF HOURS CLUB clothing concepts on an interactive sliding rail. Pick a tee, explore the designs and build a demo bag. Collection preview only.",
     "h1": "OFF HOURS CLUB",
     "indexable": false,
-    "type": "page"
-  },
-  {
-    "path": "work/paddlepod/",
-    "title": "PaddlePod: Booking Experience Design | PRIMO Group",
-    "description": "PRIMO is designing a digital booking and operational experience for PaddlePod, a swimming, play and café brand in North East England, shaped around busy families and the team behind the scenes.",
-    "h1": "PaddlePod",
-    "indexable": true,
-    "type": "page"
-  },
-  {
-    "path": "work/icamp-thailand/",
-    "title": "iCamp Thailand: Campaign Strategy & Content | PRIMO",
-    "description": "Campaign strategy and creative content concepts for iCamp Thailand, translating the camp experience into stories about adventure, friendship, play and connection.",
-    "h1": "iCamp Thailand",
-    "indexable": true,
-    "type": "page"
-  },
-  {
-    "path": "work/lakeside-property-pattaya/",
-    "title": "Lakeside Property Pattaya: Property Marketing | PRIMO",
-    "description": "Photo-led marketing concepts for Lakeside Property Pattaya, showing how pool villa photography can work across social posts and a listing portfolio.",
-    "h1": "Lakeside Property Pattaya",
-    "indexable": true,
-    "type": "page"
-  },
-  {
-    "path": "work/nathalie-winters/",
-    "title": "Nathalie Winters: Brand & Print Concepts | PRIMO",
-    "description": "Brand, print and social content concepts for Nathalie Winters, a psychotherapy practice, with calm layouts for brochures, service menus and reflection posts.",
-    "h1": "Nathalie Winters",
-    "indexable": true,
-    "type": "page"
-  },
-  {
-    "path": "work/incruises-independent-partner/",
-    "title": "inCruises Partner: Travel Content Concepts | PRIMO",
-    "description": "Travel content concepts for an independent cruise partner, covering editorial campaign imagery, short video stories and travel guide layouts.",
-    "h1": "inCruises Independent Partner",
-    "indexable": true,
     "type": "page"
   }
 ]

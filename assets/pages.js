@@ -11,4 +11,13 @@ form.addEventListener('submit',async e=>{e.preventDefault();if(!key){say('The fo
   say(j.error==='captcha_failed'?'The robot check did not pass. Please try again.':j.error==='rate_limited'?'Too many attempts. Please wait a few minutes and try again.':j.error==='invalid'?'Please check your details and try again.':'Sorry, the form is unavailable right now. Please email theuy.vanmol@primo-mc.com instead.',1)}
  catch(err){say('Network problem. Please try again, or email theuy.vanmol@primo-mc.com.',1)}
  btn.disabled=false})}
+const workFilter=document.querySelector('.work-filter');
+if(workFilter){workFilter.hidden=false;const cards=[...document.querySelectorAll('[data-work-card]')],search=document.getElementById('workSearch'),status=document.getElementById('workResults');
+ const apply=()=>{const q=(search&&search.value||'').trim().toLowerCase();const pressed=workFilter.querySelector('[aria-pressed=true]');const key=pressed?pressed.dataset.workFilter:'all';
+  let n=0;cards.forEach(card=>{const cats=(card.dataset.cats||'').split('|');const hay=(card.dataset.search||'')+' '+(card.dataset.name||'');
+   const matchFilter=key==='all'||(key==='visual'?card.dataset.kind==='visual':cats.includes(key));
+   const matchSearch=!q||hay.includes(q);const show=matchFilter&&matchSearch;card.hidden=!show;if(show)n++});
+  if(status)status.textContent=n+' UK projects shown'};
+ workFilter.addEventListener('click',e=>{const b=e.target.closest('[data-work-filter]');if(!b)return;workFilter.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button===b)));apply()});
+ search?.addEventListener('input',apply);apply()}
 })();
