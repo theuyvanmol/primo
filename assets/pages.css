@@ -56,3 +56,5 @@ html{scroll-padding-top:7rem}
 .foot{flex-wrap:wrap}.foot,.foot *{min-width:0}.footlinks{flex-wrap:wrap}
 .page-breadcrumbs{flex-wrap:wrap}.cs-hero,.cs-hero-in{min-width:0}.cs-hero{overflow-x:clip}
 @media(pointer:coarse){.foot a,.footlinks a,.page-breadcrumbs a,.cs-more a{display:inline-block;padding:10px 6px;min-height:40px}}
+/* Flagship artwork keeps its native frame so edge-to-edge headlines stay fully visible. */
+#featured-work .page-card-thumb-art{aspect-ratio:auto;width:100%;height:auto;object-fit:contain;object-position:center;padding:0;background:#14120f}
