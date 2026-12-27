@@ -9,6 +9,7 @@ from site_content import SERVICES,PROJECTS,ARTICLES
 from case_studies import CASES,render_case,jsonld as case_jsonld
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=ROOT/'site-config.json'
+WORK_SIZES=json.loads((ROOT/'assets/work/sizes.json').read_text())
 def lazy_images(html):
  n=[0]
  def f(m):
@@ -113,8 +114,21 @@ def client_art(slug,prefix):
 
 def project_cards(prefix,items=CASES):
  def thumb(v):
-  p=ROOT/'assets/work'/v['slug']/'hero.webp'
-  return '<img class="page-card-thumb" src="'+prefix+'assets/work/'+v['slug']+'/hero.webp" alt="'+esc(v['hero_alt'],quote=True)+'" width="640" height="360" loading="lazy" decoding="async">' if p.exists() else client_art(v['logo'],prefix)
+  slug=v['slug']
+  card=ROOT/'assets/work'/slug/'hero-card.webp'
+  hero=ROOT/'assets/work'/slug/'hero.webp'
+  if card.exists():
+   src=prefix+'assets/work/'+slug+'/hero-card.webp'
+   w,h=WORK_SIZES.get(slug+'/hero-card.webp') or WORK_SIZES.get(slug+'/hero.webp') or [1280,720]
+  elif hero.exists():
+   src=prefix+'assets/work/'+slug+'/hero.webp'
+   w,h=WORK_SIZES.get(slug+'/hero.webp') or [640,360]
+  else:
+   return client_art(v['logo'],prefix)
+  # Portrait photos stay in the shared landscape card frame; designed artwork keeps its native crop.
+  cls='page-card-thumb' if h>w else 'page-card-thumb page-card-thumb-art'
+  if h>w: w,h=640,360
+  return '<img class="'+cls+'" src="'+src+'" alt="'+esc(v['hero_alt'],quote=True)+'" width="'+str(w)+'" height="'+str(h)+'" loading="lazy" decoding="async">'
  return '<div class="page-grid two">'+''.join('<article class="page-card page-reveal"><div class="page-card-number">'+esc(v['sector'].upper())+'</div>'+thumb(v)+'<h3>'+esc(v['name'])+'</h3>'+paragraph(v['intro'])+'<a class="page-card-link" href="'+link(prefix,'work/'+v['slug']+'/')+'">View the case study <span aria-hidden="true">↗</span></a></article>' for v in items)+'</div>'
 
 FLAGSHIP=[c for c in CASES if c.get('origin')!='uk']
