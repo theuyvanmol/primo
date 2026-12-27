@@ -19,6 +19,7 @@ function summary(){var l=$('#qfSumList'),s=svc();l.innerHTML='';
 form.addEventListener('change',function(){follow();summary()});
 $$('.qf-cur button').forEach(function(b){b.addEventListener('click',function(){cur_c=b.getAttribute('data-cur');$$('.qf-cur button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.qf-budget').forEach(function(c){c.hidden=c.getAttribute('data-cur')!==cur_c});summary()})});
 try{var q=new URLSearchParams(location.search).get('service');if(q){q.split(',').forEach(function(v){var i=form.querySelector('input[name="service"][value="'+v.replace(/[^a-z-]/g,'')+'"]');if(i)i.checked=true})}}catch(e){}
+try{var utm=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var el=form.elements[k];if(el)el.value=(utm.get(k)||'').slice(0,120)})}catch(e){}
 follow();summary();
 function emailOK(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)}
 function validate(n){
@@ -31,7 +32,8 @@ function validate(n){
 function payload(){var f=form.elements,fu={};svc().forEach(function(s){var a=vals('f_'+s.slug);if(a.length)fu[s.slug]=a[0]});
  var b=$('.qf-budget[data-cur="'+cur_c+'"] input:checked');
  return{services:svc().map(function(s){return s.slug}),followups:fu,business_type:vals('business_type')[0],markets:vals('markets'),stage:vals('stage')[0]||'',currency:cur_c,budget:b?+b.value:-1,timeline:vals('timeline')[0],url:f.url.value.trim(),notes:f.notes.value.trim(),
-  name:f.name.value.trim(),business:f.business.value.trim(),email:f.email.value.trim(),phone:f.phone.value.trim(),via:vals('via')[0],marketing:f.marketing.checked,hp:f.hp.value,elapsed:Date.now()-t0,page:location.pathname}}
+  name:f.name.value.trim(),business:f.business.value.trim(),email:f.email.value.trim(),phone:f.phone.value.trim(),via:vals('via')[0],marketing:f.marketing.checked,hp:f.hp.value,elapsed:Date.now()-t0,page:location.pathname,
+  utm_source:(f.utm_source&&f.utm_source.value)||'',utm_medium:(f.utm_medium&&f.utm_medium.value)||'',utm_campaign:(f.utm_campaign&&f.utm_campaign.value)||'',utm_content:(f.utm_content&&f.utm_content.value)||'',utm_term:(f.utm_term&&f.utm_term.value)||''}}
 async function submit(){nextB.disabled=true;var o=nextB.textContent;nextB.textContent='Sending…';err.textContent='';var p=payload();
  try{var r=await fetch(root.getAttribute('data-endpoint'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});var j={};try{j=await r.json()}catch(e){}
   if(r.ok&&j.ok){done(p);return}

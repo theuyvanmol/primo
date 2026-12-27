@@ -74,6 +74,7 @@ module.exports = async (req, res) => {
   const follow = services.filter(s => fu[s]).map(s => SERVICES[s] + ': ' + oneLine(fu[s], 80));
   const marketing = b.marketing === true;
   const url = oneLine(b.url, 200), notes = clean(b.notes, 2000), via = pick(b.via, VIA) || 'Email';
+  const utm = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].map(k => [k, oneLine(b[k], 120) || '-']);
   // Simple priority hint so the best-fit leads are read first.
   let score = 0; if (bi === 3) score += 3; else if (bi === 2) score += 2; else if (bi === 1) score += 1; if (timeline === TIMELINE[0]) score += 2; else if (timeline === TIMELINE[1]) score += 1; if (services.length > 1) score += 1;
   const priority = score >= 4 ? 'High' : score >= 2 ? 'Medium' : 'Standard';
@@ -82,7 +83,7 @@ module.exports = async (req, res) => {
   const rows = [['Priority', priority], ['Name', name], ['Business', business], ['Email', email], ['Phone', phone], ['Prefers', via],
     ['Services', services.map(s => SERVICES[s]).join(', ')], ['Details', follow.join(' | ') || '-'], ['Business type', pick(b.business_type, BUSINESS) || '-'],
     ['Markets', markets.join(', ') || '-'], ['Stage', pick(b.stage, STAGE) || '-'], ['Budget (' + cur + ')', budget], ['Start', timeline], ['Website / social', url || '-'],
-    ['Marketing emails', marketing ? 'YES, opted in ' + when : 'No'], ['Page', oneLine(b.page, 120) || '-']];
+    ['Marketing emails', marketing ? 'YES, opted in ' + when : 'No'], ['Page', oneLine(b.page, 120) || '-']].concat(utm);
   const text = ['New service enquiry from primo-mc.com', ''].concat(rows.map(r => r[0] + ': ' + r[1]), ['', 'Notes:', notes || '-']).join('\n');
   const html = '<h2>New service enquiry from primo-mc.com</h2><table cellpadding="6" style="border-collapse:collapse;font:15px/1.5 Arial,sans-serif">' +
     rows.map(r => '<tr><td style="color:#666;vertical-align:top">' + esc(r[0]) + '</td><td><strong>' + esc(r[1]) + '</strong></td></tr>').join('') +

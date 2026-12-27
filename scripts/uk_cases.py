@@ -19,11 +19,21 @@ SERVICE_MAP = [
 ]
 
 
+TYPOS = (
+    ("franchisee's", 'franchisees'),
+    ('franchisee’s', 'franchisees'),
+    ('0 to 60 months children', 'children aged 0 to 60 months'),
+    ('has been experienced excellent', 'has experienced excellent'),
+)
+
+
 def clean(text: str) -> str:
     text = html.unescape(text or '')
     text = text.replace('\xa0', ' ').replace('\u200b', '').replace('\r', '')
     text = re.sub(r'[ \t]+', ' ', text)
     text = re.sub(r'\n{3,}', '\n\n', text)
+    for bad, good in TYPOS:
+        text = text.replace(bad, good)
     return text.strip()
 
 
@@ -150,7 +160,7 @@ def build_case(client: dict, name: str, used_titles: set[str]) -> dict:
     gallery_files = files[1:7]
     gallery = [(f, '%s project image from the UK portfolio.' % name) for f in gallery_files]
     if visual:
-        intro = clip(subtitle or ('A visual portfolio profile for %s, showing the website and brand imagery published for this UK project.' % name), 180)
+        intro = subtitle or ('A visual portfolio profile for %s, showing the website and brand imagery published for this UK project.' % name)
         lead = subtitle or 'The published project record is visual: website screens, device mock-ups and brand imagery.'
         paras = [
             '%s is included here as a UK visual portfolio profile. A written Challenge, Response and Delivered case study was not published for this project, so the page presents the original imagery rather than a reconstructed narrative.' % name,
@@ -160,7 +170,7 @@ def build_case(client: dict, name: str, used_titles: set[str]) -> dict:
             paras.append('Portfolio categories recorded for this project: %s.' % ', '.join(cats))
         did = services_raw or ([c + ' project imagery' for c in cats] or ['Website and brand presentation'])
     else:
-        intro = clip(summary or challenge or ('UK website and digital work for %s.' % name), 180)
+        intro = summary or challenge or ('UK website and digital work for %s.' % name)
         lead_src = sentences(challenge) or sentences(summary) or [intro]
         lead = clip(lead_src[0], 180)
         paras = paras_from(challenge, response, delivered)

@@ -1,0 +1,34 @@
+/* Our Work hero: obsidian, warm off-white and brushed bronze. */
+body.curate .our-work-cinematic{--hero-drift:0px;min-height:100svh;box-sizing:border-box;padding:132px 0 88px;background:#0b0b0c;border:0;overflow:hidden;isolation:isolate}
+body.curate .our-work-cinematic:before{inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0b0b0c 0%,#0b0b0cf2 34%,#0b0b0ca8 52%,transparent 72%)}
+body.curate .our-work-cinematic>.wrap{position:relative;z-index:2;max-width:1440px;width:calc(100% - 100px);margin:auto}
+body.curate .our-work-cinematic .page-breadcrumbs{color:#d8d0c4;font-size:12px;margin:0 0 clamp(28px,5vh,64px);align-items:center}
+body.curate .our-work-cinematic .page-breadcrumbs a{color:inherit}
+body.curate .our-work-cinematic .page-hero-layout{display:block}
+body.curate .our-work-cinematic .page-hero-layout>div:first-child{position:relative;width:55%;max-width:760px}
+body.curate .our-work-cinematic .page-kicker{color:#c4a574;font-size:12px;font-weight:600;letter-spacing:.22em;margin-bottom:14px}
+body.curate .our-work-cinematic .work-proof{margin:0 0 22px;color:#e8d7bc;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+body.curate.page-shell .our-work-cinematic h1{color:#f4f0e8;font-size:clamp(52px,5.55vw,100px);font-weight:300!important;line-height:1.04;letter-spacing:-.045em;margin:0 0 28px;overflow-wrap:normal;text-wrap:balance;animation:workHeroReveal .9s ease-out both}
+body.curate .our-work-cinematic .page-intro{color:#d5cdc2;font-size:clamp(16px,1.12vw,20px);line-height:1.8;max-width:550px;margin-bottom:30px;animation:workHeroReveal .9s .12s ease-out both}
+body.curate .our-work-cinematic .page-buttons{animation:workHeroReveal .9s .22s ease-out both}
+body.curate .our-work-cinematic .page-cta,body.curate .our-work-cinematic .page-secondary{font-size:13px;min-height:46px;box-sizing:border-box;padding:14px 23px}
+body.curate.page-shell .our-work-cinematic .page-secondary{border-color:#ffffff40!important;color:#f4f0e8!important}
+body.curate .our-work-cinematic .page-hero-image{position:absolute;z-index:-1;top:-132px;right:calc((100vw - 100%)/-2);width:58vw;height:calc(100% + 220px);min-height:100svh;max-height:none;aspect-ratio:auto;border-radius:0;overflow:hidden;margin:0;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+body.curate .our-work-cinematic .page-hero-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:62% 48%;border-radius:0;filter:saturate(.82) brightness(.78);transform:translateY(var(--hero-drift)) scale(1.025);transition:none}
+body.curate .our-work-cinematic .page-image-caption{position:absolute;left:auto;right:35px;bottom:35px;font-size:10px;letter-spacing:.16em;color:#e8d7bc}
+@keyframes workHeroReveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(min-width:1600px){body.curate .our-work-cinematic>.wrap{width:80%}}
+@media(max-width:1000px){body.curate .our-work-cinematic{padding-top:120px}body.curate .our-work-cinematic>.wrap{width:calc(100% - 64px)}body.curate .our-work-cinematic .page-hero-image{top:-120px;height:calc(100% + 200px)}body.curate .our-work-cinematic .page-hero-layout>div:first-child{width:62%}body.curate.page-shell .our-work-cinematic h1{font-size:clamp(50px,6.5vw,70px)}}
+@media(max-width:860px){body.curate .our-work-cinematic{min-height:0;padding:112px 0 48px;background:#0b0b0c}
+body.curate .our-work-cinematic>.wrap{width:calc(100% - 40px);padding-top:0}
+body.curate .our-work-cinematic:before{background:linear-gradient(0deg,#0b0b0cf5 0%,#0b0b0cd8 38%,#0b0b0c55 72%,#0b0b0c40)}
+body.curate .our-work-cinematic .page-breadcrumbs{margin-bottom:24px;font-size:12px}
+body.curate .our-work-cinematic .page-hero-layout>div:first-child{width:100%;max-width:none}
+body.curate .our-work-cinematic .page-hero-image{position:relative;top:auto;right:auto;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:16/10;border-radius:18px;margin:24px 0 0;z-index:0;mask-image:none}
+body.curate .our-work-cinematic .page-hero-image img{transform:none;object-position:60% 45%}
+body.curate.page-shell .our-work-cinematic h1{font-size:clamp(38px,10vw,58px);margin-bottom:18px}
+body.curate .our-work-cinematic .page-intro{font-size:16px;line-height:1.65;margin-bottom:24px}
+body.curate .our-work-cinematic .page-image-caption{display:none}
+body.curate .our-work-cinematic .page-buttons{gap:10px}
+body.curate .our-work-cinematic .page-cta,body.curate .our-work-cinematic .page-secondary{font-size:12px;padding:13px 17px}}
+@media(prefers-reduced-motion:reduce){body.curate .our-work-cinematic *,body.curate .our-work-cinematic *:before{animation:none!important;transition:none!important}body.curate .our-work-cinematic .page-hero-image img{transform:none!important}}

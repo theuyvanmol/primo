@@ -1,7 +1,7 @@
 {
   "html_pages": 154,
   "indexable_pages": 138,
-  "checked_local_references": 9946,
+  "checked_local_references": 10754,
   "sitemap_urls": 138,
   "errors": [
     "404.html: missing /_vercel/insights/script.js",
@@ -174,7 +174,7 @@
     {
       "page": "work/index.html",
       "title": 66,
-      "description": 156
+      "description": 145
     },
     {
       "page": "services/index.html",
@@ -369,7 +369,7 @@
     {
       "page": "work/little-learners/index.html",
       "title": 42,
-      "description": 99
+      "description": 104
     },
     {
       "page": "work/swayes/index.html",

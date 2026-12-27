@@ -79,3 +79,27 @@
 .cs-s img{width:auto;max-width:min(76vw,780px);max-height:520px;object-fit:contain;border-radius:8px}
 @keyframes csFade{from{opacity:0}to{opacity:1}}
 @media(max-width:860px){.cs-hero{grid-template-columns:1fr;padding:120px 5vw 40px}.cs-hero-in,.cs-hero-img{grid-column:1}.cs-hero-img{grid-row:2}.cs-grid,.cs-grid.n4{columns:1}}
+.cs-hero{gap:clamp(32px,5vw,80px);padding-top:7.5rem;scroll-margin-top:7rem}
+.cs-hero-in{max-width:36rem;padding-right:clamp(12px,2vw,28px)}
+.cs-sub{max-width:34rem}
+.cs-visual .cs-hero-in{max-width:34rem}
+.cs-preview{padding:0 0 clamp(60px,8vw,110px)}
+.cs-preview-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cs-preview-shots{display:grid;gap:22px}
+.cs-preview-side{position:sticky;top:7.5rem;padding:28px;border:1px solid #ffffff1f;border-radius:24px;background:#141416}
+.cs-preview-side h2{font-size:clamp(26px,3vw,40px);margin:0 0 14px}
+.cs-preview-side p{color:#c9c1b4;line-height:1.7}
+.cs-preview-side .page-cta{margin-top:22px}
+.cs-browser{margin:0;border:1px solid #ffffff22;border-radius:18px;background:#0c0c0d;overflow:hidden;box-shadow:0 30px 70px -36px #000}
+.cs-browser-bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:#1a1a1c;border-bottom:1px solid #ffffff14}
+.cs-browser-bar i{width:9px;height:9px;border-radius:50%;background:#5c5852}
+.cs-browser-bar i:nth-child(1){background:#8a6a4a}.cs-browser-bar i:nth-child(2){background:#6d675c}.cs-browser-bar span{margin-left:8px;color:#9d968c;font-size:11px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-browser-view{display:block;width:100%;max-height:75vh;overflow:auto;padding:0;border:0;background:#09090a;cursor:zoom-in}
+.cs-browser-view img{display:block;width:100%;height:auto}
+.cs-browser figcaption{padding:10px 14px 12px;color:#8f887e;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.cs-lightbox{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:56px 16px 20px;background:#050506e8}
+.cs-lightbox[hidden]{display:none}
+.cs-lightbox img{display:block;width:auto;max-width:min(1100px,94vw);max-height:88vh;margin:0 auto;object-fit:contain;border-radius:12px;box-shadow:0 30px 80px #000}
+.cs-lightbox-close{position:absolute;top:18px;right:18px;border:1px solid #ffffff30;border-radius:99px;background:#141416;color:#f4f3f0;padding:10px 16px}
+.cs-hero{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+@media(max-width:860px){.cs-preview-grid{grid-template-columns:1fr}.cs-preview-side{position:static}.cs-hero-in,.cs-sub{max-width:none;padding-right:0}.cs-hero{padding-left:16px;padding-right:16px}}
