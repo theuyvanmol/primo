@@ -7,6 +7,22 @@
 .page-captcha{min-height:78px}.page-captcha:empty{min-height:0}
 .page-contact-form button[disabled]{opacity:.6;cursor:wait}
 .page-card-thumb{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:8px;margin:18px 0 6px;background:radial-gradient(ellipse at 50% 40%,#2a241d,#14120f);padding:10px}
+.work-jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.work-jump a{display:inline-flex;align-items:center;padding:10px 16px;border:1px solid #ffffff2b;border-radius:99px;color:#eddfcc;font-size:11px;text-decoration:none}
+.work-jump a:hover{border-color:#e6bd8a;color:#e6bd8a}
+.work-toolbar{display:grid;gap:16px;margin-bottom:28px}
+.work-search{width:100%;max-width:420px;border:1px solid #ffffff3d;border-radius:3px;background:#24221d;padding:14px 15px;color:#f3e9db;font:inherit;font-size:13px;box-sizing:border-box}
+.work-uk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.work-uk-grid .page-card h3{font-size:20px}
+.page-radio{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border:0;padding:0;margin:0}
+.page-radio legend{font-size:11px;color:#dbcbb8;margin-bottom:9px;padding:0}
+.page-radio label{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#e8e2d8}
+.page-radio input{width:18px;height:18px;accent-color:#f0d0a5}
+.page-contact-form fieldset.page-radio{display:flex}
+.page-support-points{display:grid;gap:12px;margin:0 0 28px;padding:0;list-style:none}
+.page-support-points li{padding:14px 16px;border:1px solid #ffffff21;background:#1b1b17;color:#d9d0c3;font-size:14px;line-height:1.6}
+@media(max-width:1050px){.work-uk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.work-uk-grid{grid-template-columns:1fr}}
 .page-client-text{display:block;font-size:22px;font-weight:600;margin:22px 0}
 /* layout fixes: footer wrap, tap targets, breadcrumbs, Our Work hero without text over the photo */
 .foot{flex-wrap:wrap}.foot,.foot *{min-width:0}.footlinks{flex-wrap:wrap}

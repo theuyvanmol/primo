@@ -408,6 +408,11 @@ CASES = [{'slug': 'paddlepod',
   'feature': None,
   'strip': [],
   'did': ['Editorial campaign concept', 'Short-form video story concept', 'Travel guide layout concept']}]
+for _c in CASES:
+    _c.setdefault('origin', 'primo')
+    _c.setdefault('region', 'featured')
+from uk_cases import UK_CASES
+CASES = CASES + UK_CASES
 BYSLUG = {c['slug']: c for c in CASES}
 LOGO_BG = {}
 
@@ -445,8 +450,11 @@ def render_case(c, prefix, link, crumb, service_cards, SM, cta_html, client_art)
         out.append('<section class="cs-strip" aria-label="More from this project"><div class="cs-strip-track">%s</div></section>' % items)
     out.append('<section class="cs-did"><div class="wrap cs-two"><div class="cs-r"><p class="cs-kicker">WHAT WE DID</p><h2>The work behind %s</h2></div><ul class="cs-points big cs-r">%s</ul></div></section>' % (esc(c['short']), ''.join('<li>%s</li>' % esc(p) for p in c['did'])))
     out.append('<section class="cs-services"><div class="wrap"><p class="cs-kicker">SERVICES USED</p><h2>Services behind this project</h2>%s</div></section>' % service_cards(prefix, [SM[k] for k in c['services']]))
-    # more work
-    more = [x for x in CASES if x['slug'] != slug][:6]
+    # more work: keep related projects in the same collection first
+    origin = c.get('origin', 'primo')
+    same = [x for x in CASES if x['slug'] != slug and x.get('origin', 'primo') == origin]
+    other = [x for x in CASES if x['slug'] != slug and x.get('origin', 'primo') != origin]
+    more = (same + other)[:6]
     rows = ''.join('<li><a href="%swork/%s/"><span class="cs-more-n">%s</span><span class="cs-more-s">%s</span><span class="cs-more-a" aria-hidden="true">↗</span></a></li>' % (prefix, x['slug'], esc(x['name']), esc(x['sector'])) for x in more)
     out.append('<section class="cs-more"><div class="wrap"><p class="cs-kicker">OUR WORK</p><h2>More projects</h2><ul>%s</ul><p><a class="page-secondary" href="%swork/">See all work ↗</a></p></div></section>' % (rows, prefix))
     out.append(cta_html)
