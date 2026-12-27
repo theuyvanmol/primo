@@ -24,6 +24,34 @@
 @media(max-width:1050px){.work-uk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.work-uk-grid{grid-template-columns:1fr}}
 .page-client-text{display:block;font-size:22px;font-weight:600;margin:22px 0}
+html{scroll-padding-top:7rem}
+.page-shell main,.page-hero,.cs-hero,.page-section,h1,h2,label,.page-breadcrumbs,#ukSupportForm,#ukSupportForm label{scroll-margin-top:7rem}
+.page-hero{padding-top:7.5rem}
+.page-shell{padding-bottom:6rem}
+.page-breadcrumbs{align-items:center;gap:8px}
+.page-breadcrumbs a,.page-breadcrumbs span,.page-breadcrumbs li{display:inline-flex;align-items:center;padding:0!important;min-height:0!important;line-height:1.4}
+#featured-work,#uk-portfolio,#ukSupportForm,.page-section,.cs-preview{scroll-margin-top:7.5rem}
+.support-section>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.page-card{display:flex;flex-direction:column}
+.page-card-thumb{aspect-ratio:16/10;object-fit:cover;padding:0}
+.work-card-copy,.page-card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.page-card-link{margin-top:auto}
+.work-more-wrap{display:flex;justify-content:center;margin-top:28px}
+.work-more-wrap[hidden],#workLoadMore[hidden]{display:none}
+.support-layout{display:grid;grid-template-columns:minmax(240px,.9fr) minmax(0,1.2fr);gap:36px;max-width:960px;margin:0 auto;align-items:start}
+.support-aside h2{font-size:clamp(26px,3vw,40px);margin:0 0 14px}
+.support-aside p{color:#c9c1b4;line-height:1.7}
+.support-retainer{margin-top:24px;padding:22px;border:1px solid #ffffff21;border-radius:20px;background:#161614}
+.support-form{max-width:none}
+.support-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.page-contact-form select{color-scheme:dark}
+.support-file{position:relative}
+.support-file input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer}
+.support-file-ui{display:flex;flex-direction:column;gap:4px;padding:16px;border:1px dashed #ffffff3d;border-radius:12px;background:#1a1916}
+.support-file-ui strong{color:#f3e9db;font-size:13px}
+.support-file-ui em,.support-file-name{color:#9f8f7b;font-size:12px;font-style:normal}
+.support-mail{margin-top:36px}
+@media(max-width:860px){.support-layout,.support-grid{grid-template-columns:1fr}.page-hero{padding-top:7rem}}
 /* layout fixes: footer wrap, tap targets, breadcrumbs, Our Work hero without text over the photo */
 .foot{flex-wrap:wrap}.foot,.foot *{min-width:0}.footlinks{flex-wrap:wrap}
 .page-breadcrumbs{flex-wrap:wrap}.cs-hero,.cs-hero-in{min-width:0}.cs-hero{overflow-x:clip}

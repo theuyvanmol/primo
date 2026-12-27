@@ -13,6 +13,11 @@
   window.__ukRcLoad = () => {
     if (window.grecaptcha && grecaptcha.render && wid === null) wid = grecaptcha.render('ukSupportCaptcha', { sitekey: key, theme: 'dark' });
   };
+  const fileInput = form.querySelector('input[name=attachment]');
+  const fileName = document.getElementById('ukSupportFileName');
+  fileInput?.addEventListener('change', () => {
+    if (fileName) fileName.textContent = fileInput.files[0] ? fileInput.files[0].name : 'No file selected';
+  });
   if (key) {
     const sc = document.createElement('script');
     sc.src = 'https://www.google.com/recaptcha/api.js?onload=__ukRcLoad&render=explicit';
@@ -59,6 +64,7 @@
       const j = await r.json().catch(() => ({}));
       if (r.ok && j.ok) {
         form.reset();
+        if (fileName) fileName.textContent = 'No file selected';
         if (wid !== null) grecaptcha.reset(wid);
         say('Thank you. Your support request has been sent. We aim to respond within 48 hours, excluding weekends and UK bank holidays.');
         btn.textContent = 'Sent ✓';

@@ -423,6 +423,23 @@ def _img(prefix, slug, f, alt, lazy=True, cls=''):
             (prefix, slug, f, esc(alt, quote=True), w, h, ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"', (' class="%s"' % cls) if cls else ''))
 
 
+def _tall(slug, f):
+    w, h = SIZES.get(slug + '/' + f, (1100, 825))
+    return h > w * 1.25
+
+
+def _browser(prefix, slug, f, alt, lazy=True):
+    src = '%sassets/work/%s/%s' % (prefix, slug, f)
+    return ('<figure class="cs-browser"><div class="cs-browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>%s</span></div>'
+            '<button type="button" class="cs-browser-view" data-zoom="%s" aria-label="Open larger preview of %s">%s</button>'
+            '<figcaption>Scroll the preview, or click to zoom</figcaption></figure>' %
+            (esc(c_name_from_alt(alt)), src, esc(alt, quote=True), _img(prefix, slug, f, alt, lazy=lazy)))
+
+
+def c_name_from_alt(alt):
+    return (alt or 'Website preview').split(' project image')[0].split(' UK portfolio')[0]
+
+
 def render_case(c, prefix, link, crumb, service_cards, SM, cta_html, client_art):
     slug = c['slug']
     hero_img = (Path(ROOT / 'assets/work' / slug / 'hero.webp')).exists()
@@ -433,12 +450,24 @@ def render_case(c, prefix, link, crumb, service_cards, SM, cta_html, client_art)
         hero = '<figure class="cs-hero-img cs-hero-logo" style="--bg:%s">%s</figure>' % (bg, client_art(c['logo'], prefix))
     facts = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(k), esc(v)) for k, v in c['facts'])
     paras = ''.join('<p>%s</p>' % esc(p) for p in c['paras'])
-    out = ['<article class="cs">',
-           '<header class="cs-hero">%s<div class="cs-hero-in wrap">%s<p class="cs-kicker">%s</p><h1>%s</h1><p class="cs-sub">%s</p></div></header>' % (hero, crumb, esc(c['sector'].upper()), esc(c['name']), esc(c['intro'])),
+    visual_cls = ' cs-visual' if c.get('visual') else ''
+    out = ['<article class="cs%s">' % visual_cls,
+           '<header class="cs-hero%s">%s<div class="cs-hero-in wrap">%s<p class="cs-kicker">%s</p><h1>%s</h1><p class="cs-sub">%s</p></div></header>' % (visual_cls, hero, crumb, esc(c['sector'].upper()), esc(c['name']), esc(c['intro'])),
            '<section class="cs-facts"><div class="wrap"><dl>%s</dl></div></section>' % facts,
            '<section class="cs-intro"><div class="wrap cs-r"><h2 class="cs-lead">%s</h2><div class="cs-copy">%s</div></div></section>' % (esc(c['lead']), paras)]
     g = c['gallery']
-    if g:
+    uk_tall = c.get('origin') == 'uk' and ((hero_img and _tall(slug, 'hero.webp')) or any(_tall(slug, f) for f, _ in g))
+    if uk_tall:
+        shots = []
+        if hero_img and _tall(slug, 'hero.webp'):
+            shots.append(_browser(prefix, slug, 'hero.webp', c['hero_alt'], lazy=False))
+        for f, a in g[:6]:
+            shots.append(_browser(prefix, slug, f, a) if _tall(slug, f) else '<figure class="cs-m cs-r">%s</figure>' % _img(prefix, slug, f, a))
+        side = ('<aside class="cs-preview-side"><p class="cs-kicker">PROJECT SUMMARY</p><h2>%s</h2><p>%s · %s</p>'
+                '<ul class="cs-points">%s</ul><a class="page-cta" href="%scontact/">Discuss your project ↗</a></aside>' %
+                (esc(c['name']), esc(c['sector']), esc(c['market']), ''.join('<li>%s</li>' % esc(p) for p in c['did'][:6]), prefix))
+        out.append('<section class="cs-preview"><div class="wrap cs-preview-grid"><div class="cs-preview-shots">%s</div>%s</div></section>' % (''.join(shots), side))
+    elif g:
         figs = ''.join('<figure class="cs-m cs-m%d cs-r" data-p="%s">%s</figure>' % (i + 1, '0.06' if i % 2 else '0.1', _img(prefix, slug, f, a)) for i, (f, a) in enumerate(g[:6]))
         out.append('<section class="cs-mosaic"><div class="wrap"><div class="cs-grid n%d">%s</div></div></section>' % (len(g[:6]), figs))
     if c.get('feature'):
